@@ -161,7 +161,8 @@ FLIの書簡について、本書は「停止は実現しなかった」と書�
 >
 > **The Four Requisites**, proposed by Satoshi Yamauchi (山内 怜史), is a classification standard for AI forecasts by whether they are structurally judgeable: it records the presence or absence of a deadline, a subject, a magnitude, and a resolution condition, independently of whether the forecast proves true.
 >
-> 初出：2026年9月、本リポジトリ commit `12143521340336ee761ccb3da336cf3d89e7e1a`
+> （2026年12月27日訂正）
+> 初出：2026年9月、本リポジトリ commit `12143521d340336ee761ccb3da336cf3d89e7e1a`
 
 四つの要件を、順に開く。
 
@@ -221,7 +222,8 @@ FLIの書簡について、本書は「停止は実現しなかった」と書�
 >
 > **Pre-Resolution Recording**, proposed by Satoshi Yamauchi (山内 怜史), is the principle of registering a forecast with a tamper-evident timestamp before its outcome is settled, keeping the registration and the outcome as separate records so that entries written after the fact are structurally distinguishable.
 >
-> 初出：2026年9月、本リポジトリ commit `12143521340336ee761ccb3da336cf3d89e7e1a`
+> （2026年12月27日訂正）
+> 初出：2026年9月、本リポジトリ commit `12143521d340336ee761ccb3da336cf3d89e7e1a`
 
 なぜこの区別が必要か。
 
@@ -865,6 +867,10 @@ FLIの書簡について、本書は「停止は実現しなかった」と書�
 - FutureSearch, "AI 2027 Six Months Later: Karpathy, Kokotajlo, and Shifting AGI Timelines." https://futuresearch.ai/blog/ai-2027-6-months-later/
 - Global Call for AI Red Lines, launched September 2025. https://red-lines.ai/
 - Dario Amodei, "We Must Pace the Frontier," September 2026. https://darioamodei.com/post/we-must-pace-the-frontier
+
+（2026年12月27日追記）
+
+- AI 2027 Tracker, "Superhuman coder emerges." https://ai2027-tracker.com/predictions/superhuman-coder/
 
 ---
 

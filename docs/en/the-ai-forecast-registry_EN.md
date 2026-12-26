@@ -356,7 +356,8 @@ It closes by stating that safety and responsibility will have to be imposed from
 
 **Pre- / post-resolution.** **Post-resolution.** Registration occurred in September 2026; the deadline (September 2023) and the self-assessment (March 2024) both precede it.
 
-**Registration commit.** To be filled at publication.
+(Corrected on December 27, 2026)
+**Registration commit.** `313532b884c57be431528c8aab84605739fbdf5b`.
 
 ## What this row demonstrates
 
