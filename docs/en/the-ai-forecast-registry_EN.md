@@ -1628,7 +1628,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | This row was raised because the primary source that row 006 "AI Futures Project / Superhuman coder reached in March 2027 / 2025-04-03" marked as not reached has now been reached. The same box defines a superhuman coder as "an AI system that can do any coding tasks that the best AGI company engineer does, while being much faster and cheaper"; the quotation in row 006 (via a third-party site) lacks "while being much faster and cheaper." The March 2027 section of the scenario states "Agent-3 is a fast and cheap superhuman coder." The head of the page states "(Added Nov 22 2025 ...) 2027 was our modal (most likely) year at the time of publication, our medians were somewhat longer." The page has been amended since publication; it has not been checked against the text as of 3 April 2025 |
 
 (Added on December 27, 2026)
@@ -1657,7 +1657,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | Registered four days before the deadline. After the following sentence he continues, "And then probably by 2030 or 2031, call it five years from now, AI will be smarter than all of humanity collectively." (not included in this row). A pull quote on the same page gives the sentence without the preceding false start: "The rate at which AI is progressing, I think we might have AI that is smarter than any human by the end of this year." |
 
 (Added on December 27, 2026)
@@ -1686,7 +1686,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | In the same paragraph the author writes, "The number 30% to 50% is unimportant." The article contains another statement ("AI will do at least 80% of the economically valuable work humans do today in 80% of jobs"; no deadline) |
 
 (Added on December 27, 2026)
@@ -1715,7 +1715,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | Carried in the article as remarks made to the reporter (hence the secondary tier). The comma at the end of the quotation is as in the original. The article states that the event meant is not a nuclear incident. The speaker of row 011 |
 
 (Added on December 27, 2026)
@@ -1744,7 +1744,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | Footnote markers 1 to 3 are omitted. The preceding paragraph states, "Previously, Daniel, the most bullish of us, assigned a 50% chance of Superhuman AI Researcher (SAR) before 2029," so the authors themselves describe a change from an earlier expectation. Daniel Kokotajlo, the speaker of row 013, is one of the authors. The change is recorded in Chapter 6 |
 
 (Added on December 27, 2026)
@@ -1773,7 +1773,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | Footnote marker 5 at the end of the quotation is omitted. "Similar" refers to the experience, described in the same paragraph, of models producing results on open problems in mathematics one after another. The article contains another statement ("we should expect further transformative capabilities as we enter the ~0.68-0.7 log-perplexity window"; no deadline). A co-author of the paper in row 012 |
 
 (Added on December 27, 2026)
@@ -1802,7 +1802,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | "They" refers to the SSAs of the preceding sentence. The same post quotes a benchmark by Andon Labs in which AI agents run businesses. The speaker of rows 021 and 031 |
 
 (Added on December 27, 2026)
@@ -1831,7 +1831,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | The subject ("models") comes from the article's narration. The extra opening quotation mark inside the quotation is as printed in the article. The article describes this as roomier than his February forecast to the Financial Times (that most tasks involving sitting down at a computer would be fully automated within a year or 18 months); the primary source of the February statement is not yet recorded in the registry as of this registration. The speaker of rows 021 and 030 |
 
 (Added on December 27, 2026)
@@ -1860,7 +1860,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | "Him" in the preceding sentence is Jack Clark; the sentence before it refers to the expectation recorded as row 015. The article notes that Anthropic reported Claude "leads" 26 percent of its AI research and development work. A separate forecast from rows 033 and 034 in the same article |
 
 (Added on December 27, 2026)
@@ -1889,7 +1889,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | According to the preceding sentence the score at the time was about 173. How a change in the index's methodology would be handled is not stated. A separate forecast from rows 032 and 034 in the same article |
 
 (Added on December 27, 2026)
@@ -1918,7 +1918,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | A separate forecast from rows 032 and 033 in the same article |
 
 (Added on December 27, 2026)
@@ -1947,7 +1947,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | The author attaches a confidence level to the heading of each prediction; this one is 75%. The quotation itself is unhedged and contains no probability. The article says each prediction will be graded publicly in December 2027. Cisco sells products that govern agents' credentials (as stated in the article) |
 
 (Added on December 27, 2026)
@@ -1976,7 +1976,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | The author attaches a confidence level to the heading of each prediction; this one is 60%. The quotation itself is unhedged and contains no probability. The article says each prediction will be graded publicly in December 2027. The text sets the bar as "a named enterprise, not a research demo; public confirmation through a filing, regulator notice or post-mortem; a malicious or compromised tool—not merely a buggy one—installed by the victim’s own people; and real losses." "Real losses" is a condition not present in the quotation, and no amount is stated |
 
 (Added on December 27, 2026)
@@ -2005,7 +2005,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | The author attaches a confidence level to the heading of each prediction; this one is 55%. The quotation itself is unhedged and contains no probability. The article says each prediction will be graded publicly in December 2027. The following sentence gives the September 2026 value of the same survey as 34%, and respondents' own expectation for 12 months later as 41% |
 
 (Added on December 27, 2026)
@@ -2034,7 +2034,7 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Forecaster's own later assessment | (none; deadline not yet elapsed) |
 | Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
 | Pre- / post-resolution | Pre-resolution |
-| Registration commit |  |
+| Registration commit | `db6ba99c298cb5b52ae3dd7d197ec114c94d0303` |
 | Notes | The article omits, with an ellipsis, what stands between the quotation and the following sentence. The speaker lists his forecasts for 2027 in "Nine predictions for 2027 from a generative AI realist," dated 21 December 2026 (https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a ), but the forecasts themselves are behind a paywall and have not been reached. Row 005 is his forecast on the same subject for 2025 |
 
 ---
