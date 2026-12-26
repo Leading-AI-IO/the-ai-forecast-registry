@@ -116,6 +116,12 @@ However, the sources for rows 009 and 010, added on 16 September 2026, were reac
 The sources for rows 011 to 023, added on 29 October 2026, were reached by the author on that date.
 What was retrieved is the relevant passage, not the full text. Each row's retrieval-evidence field says so.
 
+(Added on December 27, 2026)
+
+The sources for rows 024 to 038, added on 27 December 2026, were reached by the author on that date.
+What was retrieved is the relevant passage, not the full text.
+Row 024 was raised on reaching the primary source (`ai-2027.com`) that row 006 marked as not reached as of 14 September 2026.
+
 ### References
 
 - Future of Life Institute, "Pause Giant AI Experiments: An Open Letter," 22 March 2023. https://futureoflife.org/open-letter/pause-giant-ai-experiments/
@@ -486,6 +492,21 @@ One thing first. This chapter does not say which forecasts proved correct. It sa
 | (Added on October 29, 2026)<br>021 | Mustafa Suleyman / On the verge of a coding-style breakthrough for medical records in 2027 / 2026-10-22 | ○ | ○ | × | × | Pre |
 | (Added on October 29, 2026)<br>022 | Jack Clark / ProgramBench saturated by the end of 2027 / 2026-10-26 | ○ | ○ | △ | △ | Pre |
 | (Added on October 29, 2026)<br>023 | Anthropic, PBC / Powerful AI becoming widely available within a few years / 2026-10-26 | △ | ○ | △ | △ | Pre |
+| (Added on December 27, 2026)<br>024 | AI Futures Project / AIs succeeding with 80% reliability on software tasks that take a skilled human years, by March 2027 / 2025-04-03 | ○ | ○ | ○ | △ | Pre |
+| (Added on December 27, 2026)<br>025 | Elon Musk / Possible arrival of AI smarter than any human by the end of 2026 / 2026-01-22 | ○ | ○ | △ | × | Pre |
+| (Added on December 27, 2026)<br>026 | Vinod Khosla / 30% to 50% underemployment or unemployment by 2035 or 2040 / 2026-09-14 | ○ | ○ | ○ | △ | Pre |
+| (Added on December 27, 2026)<br>027 | Geoffrey Hinton / An AI "Chornobyl" later in 2026 or in 2027 / 2026-11-03 | ○ | △ | △ | △ | Pre |
+| (Added on December 27, 2026)<br>028 | AI Futures Project / Superhuman AI Researcher likely to arrive at some point in 2027 / 2026-11-10 | ○ | ○ | ○ | △ | Pre |
+| (Added on December 27, 2026)<br>029 | Jakub Pachocki / An avalanche of fundamental pretraining advancements as soon as 2027 / 2026-11-22 | △ | ○ | △ | × | Pre |
+| (Added on December 27, 2026)<br>030 | Mustafa Suleyman / Self Sustaining Agents able to generate their own revenues in 2027 / 2026-12-06 | ○ | ○ | × | △ | Pre |
+| (Added on December 27, 2026)<br>031 | Mustafa Suleyman / Models exceeding human-level performance on many, if not most, digital knowledge work tasks by 2028 / 2026-12-07 | ○ | ○ | △ | △ | Pre |
+| (Added on December 27, 2026)<br>032 | Casey Newton / At least one frontier lab reporting by the end of 2027 that AI leads the majority of its research / 2026-12-17 | ○ | ○ | ○ | △ | Pre |
+| (Added on December 27, 2026)<br>033 | Casey Newton / The best model passing 200 on the Epoch Capabilities Index by the end of 2027 / 2026-12-17 | ○ | ○ | ○ | ○ | Pre |
+| (Added on December 27, 2026)<br>034 | Casey Newton / The best Chinese model trailing the best American one by at least nine months by the end of 2027 / 2026-12-17 | ○ | ○ | ○ | △ | Pre |
+| (Added on December 27, 2026)<br>035 | Anton Chuvakin / Fewer than 25% of production agent deployments using task-scoped, expiring credentials in 2027 / 2026-12-21 | ○ | ○ | ○ | △ | Pre |
+| (Added on December 27, 2026)<br>036 | Anton Chuvakin / A named enterprise publicly confirming in 2027 a breach that started with a malicious agent tool / 2026-12-21 | ○ | ○ | ○ | ○ | Pre |
+| (Added on December 27, 2026)<br>037 | Anton Chuvakin / Open-weight models reaching 45% or more of enterprise token usage in September 2027 / 2026-12-21 | ○ | ○ | ○ | ○ | Pre |
+| (Added on December 27, 2026)<br>038 | Gary Marcus / No AGI within 2027 / 2026-12-23 | ○ | △ | × | × | Pre |
 
 ○ = explicitly present　△ = present but requiring interpretation　× = not stated
 
@@ -690,6 +711,102 @@ After the addition, the distribution is as follows.
 
 Of 23 rows, the number a third party can confirm as answered remains 2.
 
+(Added on December 27, 2026)
+
+On 27 December 2026, the following fifteen rows were added.
+
+- 024 "AI Futures Project / AIs succeeding with 80% reliability on software tasks that take a skilled human years, by March 2027 / 2025-04-03"
+- 025 "Elon Musk / Possible arrival of AI smarter than any human by the end of 2026 / 2026-01-22"
+- 026 "Vinod Khosla / 30% to 50% underemployment or unemployment by 2035 or 2040 / 2026-09-14"
+- 027 "Geoffrey Hinton / An AI "Chornobyl" later in 2026 or in 2027 / 2026-11-03"
+- 028 "AI Futures Project / Superhuman AI Researcher likely to arrive at some point in 2027 / 2026-11-10"
+- 029 "Jakub Pachocki / An avalanche of fundamental pretraining advancements as soon as 2027 / 2026-11-22"
+- 030 "Mustafa Suleyman / Self Sustaining Agents able to generate their own revenues in 2027 / 2026-12-06"
+- 031 "Mustafa Suleyman / Models exceeding human-level performance on many, if not most, digital knowledge work tasks by 2028 / 2026-12-07"
+- 032 "Casey Newton / At least one frontier lab reporting by the end of 2027 that AI leads the majority of its research / 2026-12-17"
+- 033 "Casey Newton / The best model passing 200 on the Epoch Capabilities Index by the end of 2027 / 2026-12-17"
+- 034 "Casey Newton / The best Chinese model trailing the best American one by at least nine months by the end of 2027 / 2026-12-17"
+- 035 "Anton Chuvakin / Fewer than 25% of production agent deployments using task-scoped, expiring credentials in 2027 / 2026-12-21"
+- 036 "Anton Chuvakin / A named enterprise publicly confirming in 2027 a breach that started with a malicious agent tool / 2026-12-21"
+- 037 "Anton Chuvakin / Open-weight models reaching 45% or more of enterprise token usage in September 2027 / 2026-12-21"
+- 038 "Gary Marcus / No AGI within 2027 / 2026-12-23"
+
+Of the fifteen, three state all four requisites explicitly (033, 036, 037).
+Rows 001 and 007 are demands; among rows written as forecasts, these three are the ones that state all four.
+What the three share is that whoever supplies the answer stands outside the speaker.
+
+- 033 — the score published by Epoch AI
+- 036 — public confirmation by a named enterprise
+- 037 — the September 2027 survey by the research firm ETR
+
+Of the remaining twelve, 9 carry a resolution condition that requires interpretation (△) and 3 carry none (×).
+
+The three × rows are two statements of possibility and one resting on a term without an agreed definition.
+
+- A possibility — 025 ("might"), 029 ("could conceivably")
+- A term without an agreed definition — 038 ("AGI")
+
+The nine △ rows each lack something different.
+
+- Which task, test or statistic measures it — 024, 026, 031
+- The scale or level that qualifies — 027, 030
+- A procedure for confirming that it has happened — 028, 032
+- A method of converting a gap into months — 034
+- Which of two surveys decides — 035
+
+In 029 the deadline itself is "as soon as 2027," which does not state a time by which.
+
+After the addition, the distribution is as follows.
+
+**Rows a third party can settle when the deadline passes — 5**
+
+- 001 "Future of Life Institute / Call to pause training of AI systems more powerful than GPT-4 for six months"
+- 007 "Global Call for AI Red Lines / Call for an international agreement on AI red lines by the end of 2026"
+- 033 "Casey Newton / The best model passing 200 on the Epoch Capabilities Index by the end of 2027"
+- 036 "Anton Chuvakin / A named enterprise publicly confirming in 2027 a breach that started with a malicious agent tool"
+- 037 "Anton Chuvakin / Open-weight models reaching 45% or more of enterprise token usage in September 2027"
+
+**Rows awaiting their author's adjudication — 12**
+
+- 002 "Gary Marcus / No mindblowing GPT within 2024"
+- 003 "Gary Marcus / Timing of the start of the generative-AI bubble collapse"
+- 004 "Gary Marcus / Revision of the timing of the generative-AI bubble collapse"
+- 005 "Gary Marcus / No AGI within 2025"
+- 010 "Bill Gates / Decisions in the next 12 to 18 months that determine who benefits from AI"
+- 011 "Geoffrey Hinton / Maybe a year left for Congress to put guardrails on AI"
+- 013 "Daniel Kokotajlo / About 50% chance that AIs do the whole research process by the end of 2028"
+- 015 "Jack Clark / Full recursive self-improvement more likely to become possible in 2027"
+- 021 "Mustafa Suleyman / On the verge of a coding-style breakthrough for medical records in 2027"
+- 025 "Elon Musk / Possible arrival of AI smarter than any human by the end of 2026"
+- 029 "Jakub Pachocki / An avalanche of fundamental pretraining advancements as soon as 2027"
+- 038 "Gary Marcus / No AGI within 2027"
+
+**Rows where a definition or predicate leaves interpretation — 21**
+
+- 006 "AI Futures Project / Superhuman coder reached in March 2027"
+- 008 "Dario Amodei / Capability of an agent swarm to take over the entire internet within 6-12 months"
+- 009 "Bernie Sanders / Hope that a treaty pausing advanced AI development and banning superintelligence will be negotiated at the US-China summit"
+- 012 "Alan Chan and 21 co-authors / Automation of months-long AI R&D projects by mid-2028"
+- 014 "Marius Hobbhahn / A fully automated AI researcher built within the next two years"
+- 016 "International Monetary Fund / A greater-than-expected AI build-out raising world GDP by 0.6 percent by 2029"
+- 017 "Demis Hassabis / Hacking incidents involving AI systems could become major over next year and the next couple of years"
+- 018 "Jack Clark / US GDP reaching 44 trillion by 2030 under singularity-esque conditions"
+- 019 "Elon Musk / Optimus issues solved and deliveries to companies outside Tesla around the end of 2027"
+- 020 "Mark Zuckerberg / Muse cost efficiency improved by more than 10x in the next year"
+- 022 "Jack Clark / ProgramBench saturated by the end of 2027"
+- 023 "Anthropic, PBC / Powerful AI becoming widely available within a few years"
+- 024 "AI Futures Project / AIs succeeding with 80% reliability on software tasks that take a skilled human years, by March 2027"
+- 026 "Vinod Khosla / 30% to 50% underemployment or unemployment by 2035 or 2040"
+- 027 "Geoffrey Hinton / An AI "Chornobyl" later in 2026 or in 2027"
+- 028 "AI Futures Project / Superhuman AI Researcher likely to arrive at some point in 2027"
+- 030 "Mustafa Suleyman / Self Sustaining Agents able to generate their own revenues in 2027"
+- 031 "Mustafa Suleyman / Models exceeding human-level performance on many, if not most, digital knowledge work tasks by 2028"
+- 032 "Casey Newton / At least one frontier lab reporting by the end of 2027 that AI leads the majority of its research"
+- 034 "Casey Newton / The best Chinese model trailing the best American one by at least nine months by the end of 2027"
+- 035 "Anton Chuvakin / Fewer than 25% of production agent deployments using task-scoped, expiring credentials in 2027"
+
+Of 38 rows, the number a third party can confirm as answered is now 5. It is the first time since the first edition of 14 September 2026 that this number has moved from 2.
+
 ## What form shows
 
 The table in this chapter does not show the quality of forecasts. It shows **who can answer them.**
@@ -708,6 +825,13 @@ A statement missing requisites can be answered only by its author. The answer co
 For 006 "AI Futures Project / Superhuman coder reached in March 2027," this book has not, as of 14 September 2026, reached `ai-2027.com` directly. The definition quoted above is taken from a third-party site quoting the document's appendix. Kokotajlo's reported statement that his median moved from 2028 to 2029 likewise comes by way of an article by the co-authoring organisation FutureSearch.
 
 By this book's criteria, that is **secondary.** In the registry of Chapter 4, the source tier of 006 "AI Futures Project / Superhuman coder reached in March 2027" is marked secondary, and a row will be appended once the primary source is reached. **A row not reached in primary form is never written as though it had been.** Of the eight rows in the first edition, this is the only one in that condition.
+
+(Added on December 27, 2026)
+
+On 27 December 2026, this book reached `ai-2027.com` directly.
+The dated statement in that site's box "Why we forecast a superhuman coder in early 2027" was added as row 024 "AI Futures Project / AIs succeeding with 80% reliability on software tasks that take a skilled human years, by March 2027 / 2025-04-03."
+The definition of a superhuman coder in the same box carries a condition absent from the quotation in row 006 (via a third-party site): "while being much faster and cheaper."
+Row 006 keeps its values as registered.
 
 ### References
 
@@ -779,6 +903,21 @@ Post-resolution 5, pre-resolution 3. Primary 7, secondary 1.
 | (Added on October 29, 2026)<br>021 | Mustafa Suleyman / On the verge of a coding-style breakthrough for medical records in 2027 / 2026-10-22 | secondary | Pre-resolution |
 | (Added on October 29, 2026)<br>022 | Jack Clark / ProgramBench saturated by the end of 2027 / 2026-10-26 | primary | Pre-resolution |
 | (Added on October 29, 2026)<br>023 | Anthropic, PBC / Powerful AI becoming widely available within a few years / 2026-10-26 | primary | Pre-resolution |
+| (Added on December 27, 2026)<br>024 | AI Futures Project / AIs succeeding with 80% reliability on software tasks that take a skilled human years, by March 2027 / 2025-04-03 | primary | Pre-resolution |
+| (Added on December 27, 2026)<br>025 | Elon Musk / Possible arrival of AI smarter than any human by the end of 2026 / 2026-01-22 | primary | Pre-resolution |
+| (Added on December 27, 2026)<br>026 | Vinod Khosla / 30% to 50% underemployment or unemployment by 2035 or 2040 / 2026-09-14 | primary | Pre-resolution |
+| (Added on December 27, 2026)<br>027 | Geoffrey Hinton / An AI "Chornobyl" later in 2026 or in 2027 / 2026-11-03 | secondary | Pre-resolution |
+| (Added on December 27, 2026)<br>028 | AI Futures Project / Superhuman AI Researcher likely to arrive at some point in 2027 / 2026-11-10 | primary | Pre-resolution |
+| (Added on December 27, 2026)<br>029 | Jakub Pachocki / An avalanche of fundamental pretraining advancements as soon as 2027 / 2026-11-22 | primary | Pre-resolution |
+| (Added on December 27, 2026)<br>030 | Mustafa Suleyman / Self Sustaining Agents able to generate their own revenues in 2027 / 2026-12-06 | primary | Pre-resolution |
+| (Added on December 27, 2026)<br>031 | Mustafa Suleyman / Models exceeding human-level performance on many, if not most, digital knowledge work tasks by 2028 / 2026-12-07 | secondary | Pre-resolution |
+| (Added on December 27, 2026)<br>032 | Casey Newton / At least one frontier lab reporting by the end of 2027 that AI leads the majority of its research / 2026-12-17 | primary | Pre-resolution |
+| (Added on December 27, 2026)<br>033 | Casey Newton / The best model passing 200 on the Epoch Capabilities Index by the end of 2027 / 2026-12-17 | primary | Pre-resolution |
+| (Added on December 27, 2026)<br>034 | Casey Newton / The best Chinese model trailing the best American one by at least nine months by the end of 2027 / 2026-12-17 | primary | Pre-resolution |
+| (Added on December 27, 2026)<br>035 | Anton Chuvakin / Fewer than 25% of production agent deployments using task-scoped, expiring credentials in 2027 / 2026-12-21 | primary | Pre-resolution |
+| (Added on December 27, 2026)<br>036 | Anton Chuvakin / A named enterprise publicly confirming in 2027 a breach that started with a malicious agent tool / 2026-12-21 | primary | Pre-resolution |
+| (Added on December 27, 2026)<br>037 | Anton Chuvakin / Open-weight models reaching 45% or more of enterprise token usage in September 2027 / 2026-12-21 | primary | Pre-resolution |
+| (Added on December 27, 2026)<br>038 | Gary Marcus / No AGI within 2027 / 2026-12-23 | secondary | Pre-resolution |
 
 As of 16 September 2026, the registry holds ten rows.
 Post-resolution 5, pre-resolution 5.
@@ -789,6 +928,12 @@ Primary 9, secondary 1.
 As of 29 October 2026, the registry holds 23 rows.
 Post-resolution 5, pre-resolution 18.
 Primary 17, secondary 6.
+
+(Added on December 27, 2026)
+
+As of 27 December 2026, the registry holds 38 rows.
+Post-resolution 5, pre-resolution 33.
+Primary 29, secondary 9.
 
 ---
 
@@ -1457,6 +1602,441 @@ In the data, too, row 009 is not rewritten; the outcome is appended to `outcomes
 | Registration commit |`0fcc7c5ba3444e81da216fa715a48be655cf1a8f` |
 | Notes | The preceding sentence is the section heading placed immediately before the quotation. The following sentence is the first item of the bullet list that follows. The cover is marked "Subject to Completion," and the wording may change in later amendments. The same filing cites IDC's estimate of a cumulative global economic impact of $22.5 trillion by 2031 and states "We believe the impact could be even greater." (not included in this row because it rests on a third-party estimate) |
 
+(Added on December 27, 2026)
+
+### 024 "AI Futures Project / AIs succeeding with 80% reliability on software tasks that take a skilled human years, by March 2027 / 2025-04-03"
+
+| Column | Content |
+|---|---|
+| ID | 024 |
+| Row name (formal) | AI Futures Project / AIs succeeding with 80% reliability on software tasks that take a skilled human years, by March 2027 / 2025-04-03 |
+| Speaker | AI Futures Project (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean) |
+| Date of statement | 2025-04-03 |
+| Note on date | As displayed on the primary site ("Published April 3rd 2025") |
+| Medium | Scenario document "AI 2027" (web edition), box "Why we forecast a superhuman coder in early 2027" |
+| Verbatim quotation | If the trend continues to speed up, by March 2027 AIs could succeed with 80% reliability on software tasks that would take a skilled human years to complete. |
+| Preceding sentence | According to a recent METR report, the length of coding tasks AIs can handle, their “time horizon”, doubled every 7 months from 2019 - 2024 and every 4 months from 2024-onward. |
+| Following sentence | Such is roughly the capability progression in AI 2027. |
+| Primary URL | https://ai-2027.com/ |
+| Retrieval evidence | AI 2027 (accessed 2026-12-27, passage retrieved) |
+| Source tier | primary |
+| Deadline | Yes (March 2027) |
+| Subject | Yes (AI performing software tasks) |
+| Magnitude | Yes (80% reliability / tasks taking a skilled human years) |
+| Resolution condition | Partial ("could": a statement of possibility with a condition attached — if the trend continues to speed up; no procedure is given for which tasks reliability is measured on) |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | This row was raised because the primary source that row 006 "AI Futures Project / Superhuman coder reached in March 2027 / 2025-04-03" marked as not reached has now been reached. The same box defines a superhuman coder as "an AI system that can do any coding tasks that the best AGI company engineer does, while being much faster and cheaper"; the quotation in row 006 (via a third-party site) lacks "while being much faster and cheaper." The March 2027 section of the scenario states "Agent-3 is a fast and cheap superhuman coder." The head of the page states "(Added Nov 22 2025 ...) 2027 was our modal (most likely) year at the time of publication, our medians were somewhat longer." The page has been amended since publication; it has not been checked against the text as of 3 April 2025 |
+
+(Added on December 27, 2026)
+
+### 025 "Elon Musk / Possible arrival of AI smarter than any human by the end of 2026 / 2026-01-22"
+
+| Column | Content |
+|---|---|
+| ID | 025 |
+| Row name (formal) | Elon Musk / Possible arrival of AI smarter than any human by the end of 2026 / 2026-01-22 |
+| Speaker | Elon Musk (Chief Executive Officer, Tesla) |
+| Date of statement | 2026-01-22 |
+| Note on date | No date is displayed on the primary page ("recorded at the World Economic Forum annual meeting in Davos"). Secondary reporting (Euronews and others) gives 22 January 2026 |
+| Medium | Conversation at the World Economic Forum annual meeting, Davos (interviewer: Larry Fink), from the transcript published by the organiser |
+| Verbatim quotation | We might have AI that is smarter than any human by the end of this year. |
+| Preceding sentence | I don't know what's going to happen in 10 years, but the rate at which AI is progressing, I think we've... |
+| Following sentence | And I would say no later than next year. |
+| Primary URL | https://www.weforum.org/podcasts/meet-the-leader/conversation-with-elon-musk-davos-2026 |
+| Retrieval evidence | Conversation with Elon Musk \| World Economic Forum (accessed 2026-12-27, passage retrieved) |
+| Source tier | primary |
+| Deadline | Yes (2026-12-31; the following sentence says "no later than next year," i.e. 2027) |
+| Subject | Yes (AI that is smarter than any human) |
+| Magnitude | Partial ("smarter than any human"; no measurable scale stated) |
+| Resolution condition | No ("might": a statement of possibility; no state counting as "smarter than any human" is specified) |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | Registered four days before the deadline. After the following sentence he continues, "And then probably by 2030 or 2031, call it five years from now, AI will be smarter than all of humanity collectively." (not included in this row). A pull quote on the same page gives the sentence without the preceding false start: "The rate at which AI is progressing, I think we might have AI that is smarter than any human by the end of this year." |
+
+(Added on December 27, 2026)
+
+### 026 "Vinod Khosla / 30% to 50% underemployment or unemployment by 2035 or 2040 / 2026-09-14"
+
+| Column | Content |
+|---|---|
+| ID | 026 |
+| Row name (formal) | Vinod Khosla / 30% to 50% underemployment or unemployment by 2035 or 2040 / 2026-09-14 |
+| Speaker | Vinod Khosla (founder, Khosla Ventures) |
+| Date of statement | 2026-09-14 |
+| Note on date |  |
+| Medium | His signed op-ed in The Information, "Refounding America: The Tax Code Needs to Change in the Age of AI" |
+| Verbatim quotation | The question isn’t whether mass underemployment arrives by 2035 or 2040—I’d put my guesstimate of 30% to 50% underemployment or unemployment with very wide error bars—but whether we have a coherent policy framework ready when it does and a strong safety net for those impacted. |
+| Preceding sentence | And that shift will happen faster than most people in Washington believe. |
+| Following sentence | And yes, in this world, production of goods and services will grow fast, and many alternative better jobs as speculated below will be created. |
+| Primary URL | https://www.theinformation.com/articles/refounding-america-tax-code-needs-change-age-ai |
+| Retrieval evidence | Refounding America: The Tax Code Needs to Change in the Age of AI — The Information (accessed 2026-12-27, passage retrieved) |
+| Source tier | primary |
+| Deadline | Yes (2035 or 2040) |
+| Subject | Yes (underemployment or unemployment) |
+| Magnitude | Yes (30% to 50%) |
+| Resolution condition | Partial (two deadlines are given side by side, and which statistic measures "underemployment or unemployment" is not specified) |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | In the same paragraph the author writes, "The number 30% to 50% is unimportant." The article contains another statement ("AI will do at least 80% of the economically valuable work humans do today in 80% of jobs"; no deadline) |
+
+(Added on December 27, 2026)
+
+### 027 "Geoffrey Hinton / An AI "Chornobyl" later in 2026 or in 2027 / 2026-11-03"
+
+| Column | Content |
+|---|---|
+| ID | 027 |
+| Row name (formal) | Geoffrey Hinton / An AI "Chornobyl" later in 2026 or in 2027 / 2026-11-03 |
+| Speaker | Geoffrey Hinton (Professor Emeritus, University of Toronto; 2024 Nobel laureate in Physics) |
+| Date of statement | 2026-11-03 |
+| Note on date | Date of publication. The date of the interview is not stated in the article |
+| Medium | Interview (The Guardian, interviewer: Robert Booth) |
+| Verbatim quotation | Either later this year or next year we’ll see Chornobyl, and that may be enough to make people really pay attention, |
+| Preceding sentence | (the article's narration; no sentence by the speaker retrieved) |
+| Following sentence | (the article's narration; no sentence by the speaker retrieved) |
+| Primary URL | https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai |
+| Retrieval evidence | AI ‘godfather’ Geoffrey Hinton: it might turn out we were better off without AI \| UK news \| The Guardian (accessed 2026-12-27, passage retrieved) |
+| Source tier | secondary |
+| Deadline | Yes (later this year or next year / 2027-12-31) |
+| Subject | Partial ("Chornobyl" is a metaphor; that it means a large-scale incident involving AI comes from the article's narration) |
+| Magnitude | Partial ("Chornobyl" as a metaphor of scale; no measurable scale stated) |
+| Resolution condition | Partial (the article reports examples he gave — an attack on the electricity system that "causes a massive brownout," or an incident that brings down the financial system for a week; the threshold is not specified) |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | Carried in the article as remarks made to the reporter (hence the secondary tier). The comma at the end of the quotation is as in the original. The article states that the event meant is not a nuclear incident. The speaker of row 011 |
+
+(Added on December 27, 2026)
+
+### 028 "AI Futures Project / Superhuman AI Researcher likely to arrive at some point in 2027 / 2026-11-10"
+
+| Column | Content |
+|---|---|
+| ID | 028 |
+| Row name (formal) | AI Futures Project / Superhuman AI Researcher likely to arrive at some point in 2027 / 2026-11-10 |
+| Speaker | AI Futures Project (Eli Lifland, Brendan Halstead, Daniel Kokotajlo and 3 others) |
+| Date of statement | 2026-11-10 |
+| Note on date | The page metadata (published time) is 2026-11-11T01:15:14+09:00, which is 2026-11-10 in UTC. Viewed from Japan the page displays "Nov 11, 2026" |
+| Medium | AI Futures Project blog, "Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All" |
+| Verbatim quotation | Now, all of us forecast that Superhuman AI Researcher (SAR) will likely arrive at some point in 2027 (assuming no substantial deliberate slowdown). |
+| Preceding sentence | SAR is roughly the point at which a company would rather fire all their human researchers and rely solely on automated AI researchers than have a team of the best human researchers in the world with no AIs. |
+| Following sentence | We also predict a 35-65% chance that Top-Expert-Dominating AI (TED-AI), AIs that can automate all white-collar work, will arrive before 2028. |
+| Primary URL | https://blog.aifutures.org/p/q35-timelines-update-looks-like-the |
+| Retrieval evidence | Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All (accessed 2026-12-27, passage retrieved) |
+| Source tier | primary |
+| Deadline | Yes (within 2027) |
+| Subject | Yes (arrival of a Superhuman AI Researcher (SAR)) |
+| Magnitude | Yes (defined in footnote 1: "an AI that matches the research taste of the best human researchers at an AGI company and can fully automate its coding") |
+| Resolution condition | Partial ("likely," conditional on no substantial deliberate slowdown; a definition exists, but no procedure for confirming that an AI inside a company meets it) |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | Footnote markers 1 to 3 are omitted. The preceding paragraph states, "Previously, Daniel, the most bullish of us, assigned a 50% chance of Superhuman AI Researcher (SAR) before 2029," so the authors themselves describe a change from an earlier expectation. Daniel Kokotajlo, the speaker of row 013, is one of the authors. The change is recorded in Chapter 6 |
+
+(Added on December 27, 2026)
+
+### 029 "Jakub Pachocki / An avalanche of fundamental pretraining advancements as soon as 2027 / 2026-11-22"
+
+| Column | Content |
+|---|---|
+| ID | 029 |
+| Row name (formal) | Jakub Pachocki / An avalanche of fundamental pretraining advancements as soon as 2027 / 2026-11-22 |
+| Speaker | Jakub Pachocki (Chief Scientist, OpenAI) |
+| Date of statement | 2026-11-22 |
+| Note on date |  |
+| Medium | His article on the official OpenAI site, "Perplexity and Intelligence" |
+| Verbatim quotation | While this field relies more on experimentation, there is a long history of simple insights being missed for years; and so as soon as 2027 we could conceivably see a similar avalanche of fundamental pretraining advancements. |
+| Preceding sentence | Having experienced that allows us to extrapolate—such a sudden transformation is plausible in deep learning research too. |
+| Following sentence | While I expect AI will also significantly contribute to progress on alignment and monitoring, I think that progress is unlikely to be fast enough to allow the full potential acceleration in pretraining. |
+| Primary URL | https://openai.com/index/perplexity-and-intelligence/ |
+| Retrieval evidence | Perplexity and Intelligence \| OpenAI (accessed 2026-12-27, passage retrieved) |
+| Source tier | primary |
+| Deadline | Partial ("as soon as 2027"; only the earliest time is given, not a time by which) |
+| Subject | Yes (fundamental advancements in pretraining) |
+| Magnitude | Partial ("avalanche"; no measurable scale stated) |
+| Resolution condition | No ("could conceivably": a statement of possibility; what would count as an avalanche is not stated) |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | Footnote marker 5 at the end of the quotation is omitted. "Similar" refers to the experience, described in the same paragraph, of models producing results on open problems in mathematics one after another. The article contains another statement ("we should expect further transformative capabilities as we enter the ~0.68-0.7 log-perplexity window"; no deadline). A co-author of the paper in row 012 |
+
+(Added on December 27, 2026)
+
+### 030 "Mustafa Suleyman / Self Sustaining Agents able to generate their own revenues in 2027 / 2026-12-06"
+
+| Column | Content |
+|---|---|
+| ID | 030 |
+| Row name (formal) | Mustafa Suleyman / Self Sustaining Agents able to generate their own revenues in 2027 / 2026-12-06 |
+| Speaker | Mustafa Suleyman (Chief Executive Officer, Microsoft AI) |
+| Date of statement | 2026-12-06 |
+| Note on date | The posting time derived from the post ID is 2026-12-06T03:50:13Z (UTC) |
+| Medium | His own post on X |
+| Verbatim quotation | Next year they’ll be able to generate their own revenues, own assets (probably crypto), use their profits to buy their own compute and operate with increasing autonomy. |
+| Preceding sentence | But another concern I have had for a while is the arrival of SSAs (Self Sustaining Agents). |
+| Following sentence | This would be a treacherous turn. |
+| Primary URL | https://x.com/mustafasuleyman/status/2129423138874401075 |
+| Retrieval evidence | Mustafa Suleyman on X: "We are all very fixated on RSI. ..." (accessed 2026-12-27, passage retrieved) |
+| Source tier | primary |
+| Deadline | Yes (next year / within 2027) |
+| Subject | Yes (SSAs, Self Sustaining Agents) |
+| Magnitude | No |
+| Resolution condition | Partial ("be able to": a statement of capability; confirmable if such agents appear, but the level of revenue or autonomy that qualifies is not specified) |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | "They" refers to the SSAs of the preceding sentence. The same post quotes a benchmark by Andon Labs in which AI agents run businesses. The speaker of rows 021 and 031 |
+
+(Added on December 27, 2026)
+
+### 031 "Mustafa Suleyman / Models exceeding human-level performance on many, if not most, digital knowledge work tasks by 2028 / 2026-12-07"
+
+| Column | Content |
+|---|---|
+| ID | 031 |
+| Row name (formal) | Mustafa Suleyman / Models exceeding human-level performance on many, if not most, digital knowledge work tasks by 2028 / 2026-12-07 |
+| Speaker | Mustafa Suleyman (Chief Executive Officer, Microsoft AI) |
+| Date of statement | 2026-12-07 |
+| Note on date | The article is dated 7 December 2026 and places the remarks "on Monday"; 7 December 2026 was a Monday |
+| Medium | On-stage remarks at Fortune Brainstorm AI, San Francisco (interviewer: Jeremy Kahn), as reported by Fortune |
+| Verbatim quotation | exceed human-level performance on many, if not most, digital knowledge work tasks, “I think likely in ’27, but certainly by ’28. |
+| Preceding sentence | (the article's narration; no sentence by the speaker retrieved) |
+| Following sentence | (the article's narration; no sentence by the speaker retrieved) |
+| Primary URL | https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/ |
+| Retrieval evidence | No, you can’t make Claude or ChatGPT ‘suffer’: Microsoft’s AI chief on the consciousness debate \| Fortune (accessed 2026-12-27, passage retrieved) |
+| Source tier | secondary |
+| Deadline | Yes (likely in 2027, certainly by 2028 / 2028-12-31) |
+| Subject | Yes (digital knowledge work tasks) |
+| Magnitude | Partial ("many, if not most"; no proportion stated) |
+| Resolution condition | Partial (which tasks or tests measure "human-level performance" is not specified) |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | The subject ("models") comes from the article's narration. The extra opening quotation mark inside the quotation is as printed in the article. The article describes this as roomier than his February forecast to the Financial Times (that most tasks involving sitting down at a computer would be fully automated within a year or 18 months); the primary source of the February statement is not yet recorded in the registry as of this registration. The speaker of rows 021 and 030 |
+
+(Added on December 27, 2026)
+
+### 032 "Casey Newton / At least one frontier lab reporting by the end of 2027 that AI leads the majority of its research / 2026-12-17"
+
+| Column | Content |
+|---|---|
+| ID | 032 |
+| Row name (formal) | Casey Newton / At least one frontier lab reporting by the end of 2027 that AI leads the majority of its research / 2026-12-17 |
+| Speaker | Casey Newton (founder and reporter, Platformer) |
+| Date of statement | 2026-12-17 |
+| Note on date | The page displays "17 Dec 2026." The page metadata (published time) is 2026-12-18T01:22:44Z (UTC) |
+| Medium | His newsletter Platformer, "7 predictions for 2027" |
+| Verbatim quotation | By the end of 2027, at least one frontier lab will report that AI leads the majority of its research, with humans supervising rather than doing the work. |
+| Preceding sentence | Barring industrywide agreement (or government orders) to “pace the frontier,” I see little reason to doubt him. |
+| Following sentence | Epoch AI's Capabilities Index, which rolls dozens of benchmarks into a single score, has risen about 14 points a year since reasoning models arrived in late 2024. |
+| Primary URL | https://www.platformer.news/7-predictions-for-2027/ |
+| Retrieval evidence | 7 predictions for 2027 (accessed 2026-12-27, passage retrieved) |
+| Source tier | primary |
+| Deadline | Yes (2027-12-31) |
+| Subject | Yes (a frontier lab's report on its own research) |
+| Magnitude | Yes (at least one lab / the majority of its research) |
+| Resolution condition | Partial (whether a report exists can be confirmed, but the scope of "frontier lab" and how "AI leads" is measured are not specified) |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | "Him" in the preceding sentence is Jack Clark; the sentence before it refers to the expectation recorded as row 015. The article notes that Anthropic reported Claude "leads" 26 percent of its AI research and development work. A separate forecast from rows 033 and 034 in the same article |
+
+(Added on December 27, 2026)
+
+### 033 "Casey Newton / The best model passing 200 on the Epoch Capabilities Index by the end of 2027 / 2026-12-17"
+
+| Column | Content |
+|---|---|
+| ID | 033 |
+| Row name (formal) | Casey Newton / The best model passing 200 on the Epoch Capabilities Index by the end of 2027 / 2026-12-17 |
+| Speaker | Casey Newton (founder and reporter, Platformer) |
+| Date of statement | 2026-12-17 |
+| Note on date | The page displays "17 Dec 2026." The page metadata (published time) is 2026-12-18T01:22:44Z (UTC) |
+| Medium | His newsletter Platformer, "7 predictions for 2027" |
+| Verbatim quotation | I predict that by the end of 2027, the best model will crack 200, which would represent roughly two years of progress packed into one. |
+| Preceding sentence | Today's top model, Anthropic's Claude Fable 5.2, scores about 173. |
+| Following sentence | (none; followed by the heading of the next prediction) |
+| Primary URL | https://www.platformer.news/7-predictions-for-2027/ |
+| Retrieval evidence | 7 predictions for 2027 (accessed 2026-12-27, passage retrieved) |
+| Source tier | primary |
+| Deadline | Yes (2027-12-31) |
+| Subject | Yes (the score of the best model on Epoch AI's Capabilities Index; the index is named two sentences earlier) |
+| Magnitude | Yes (above 200) |
+| Resolution condition | Yes (whether the score published by a third party, Epoch AI, exceeds 200) |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | According to the preceding sentence the score at the time was about 173. How a change in the index's methodology would be handled is not stated. A separate forecast from rows 032 and 034 in the same article |
+
+(Added on December 27, 2026)
+
+### 034 "Casey Newton / The best Chinese model trailing the best American one by at least nine months by the end of 2027 / 2026-12-17"
+
+| Column | Content |
+|---|---|
+| ID | 034 |
+| Row name (formal) | Casey Newton / The best Chinese model trailing the best American one by at least nine months by the end of 2027 / 2026-12-17 |
+| Speaker | Casey Newton (founder and reporter, Platformer) |
+| Date of statement | 2026-12-17 |
+| Note on date | The page displays "17 Dec 2026." The page metadata (published time) is 2026-12-18T01:22:44Z (UTC) |
+| Medium | His newsletter Platformer, "7 predictions for 2027" |
+| Verbatim quotation | So here's my prediction: by the end of 2027, the best Chinese model will trail the best American one by at least nine months on Epoch AI's capabilities index, up from roughly seven today. |
+| Preceding sentence | (Chinese labs have since moved on to Gemini; I expect Google will bring an end to that, too.) |
+| Following sentence | There will still be plenty of cheap, capable open-weight models from DeepSeek, Alibaba, and Moonshot, but the AI race will remain the US’ to lose. |
+| Primary URL | https://www.platformer.news/7-predictions-for-2027/ |
+| Retrieval evidence | 7 predictions for 2027 (accessed 2026-12-27, passage retrieved) |
+| Source tier | primary |
+| Deadline | Yes (2027-12-31) |
+| Subject | Yes (the gap between the best Chinese and the best American model) |
+| Magnitude | Yes (at least nine months) |
+| Resolution condition | Partial (the index is named, but how a gap in scores is converted into months is not specified) |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | A separate forecast from rows 032 and 033 in the same article |
+
+(Added on December 27, 2026)
+
+### 035 "Anton Chuvakin / Fewer than 25% of production agent deployments using task-scoped, expiring credentials in 2027 / 2026-12-21"
+
+| Column | Content |
+|---|---|
+| ID | 035 |
+| Row name (formal) | Anton Chuvakin / Fewer than 25% of production agent deployments using task-scoped, expiring credentials in 2027 / 2026-12-21 |
+| Speaker | Anton Chuvakin (Vice President, Security Product Management, Cisco) |
+| Date of statement | 2026-12-21 |
+| Note on date |  |
+| Medium | His article on the official Cisco blog, "Objects at Rest Stay at Rest: 5 Security Predictions for 2027" |
+| Verbatim quotation | Fewer than 25% of production deployments will use task-scoped credentials that expire when the task ends. |
+| Preceding sentence | As agents leave pilots in 2027, most will inherit a human’s role and access, or the broad access once handed to workloads. |
+| Following sentence | Expiring delegation takes integration work. |
+| Primary URL | https://blogs.cisco.com/security/objects-at-rest-stay-at-rest-5-security-predictions-for-2027 |
+| Retrieval evidence | Objects at Rest Stay at Rest: 5 Security Predictions for 2027 - Cisco Blogs (accessed 2026-12-27, passage retrieved) |
+| Source tier | primary |
+| Deadline | Yes (2027, from the preceding sentence) |
+| Subject | Yes (production deployments of AI agents) |
+| Magnitude | Yes (fewer than 25%) |
+| Resolution condition | Partial (the scoring table in the article gives "2027 enterprise IAM or Cisco Duo survey," without fixing which of the two decides) |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | The author attaches a confidence level to the heading of each prediction; this one is 75%. The quotation itself is unhedged and contains no probability. The article says each prediction will be graded publicly in December 2027. Cisco sells products that govern agents' credentials (as stated in the article) |
+
+(Added on December 27, 2026)
+
+### 036 "Anton Chuvakin / A named enterprise publicly confirming in 2027 a breach that started with a malicious agent tool / 2026-12-21"
+
+| Column | Content |
+|---|---|
+| ID | 036 |
+| Row name (formal) | Anton Chuvakin / A named enterprise publicly confirming in 2027 a breach that started with a malicious agent tool / 2026-12-21 |
+| Speaker | Anton Chuvakin (Vice President, Security Product Management, Cisco) |
+| Date of statement | 2026-12-21 |
+| Note on date |  |
+| Medium | His article on the official Cisco blog, "Objects at Rest Stay at Rest: 5 Security Predictions for 2027" |
+| Verbatim quotation | In 2027, a named enterprise publicly confirms a breach that started with a malicious or compromised MCP server, plugin or agent skill that its own developers or employees installed. |
+| Preceding sentence | The last two are about where something finally gives. |
+| Following sentence | Agent tool registries look like early package managers, with fewer reviewers and broader permissions—and packages that can read the inbox, call the APIs and act on the user’s behalf. |
+| Primary URL | https://blogs.cisco.com/security/objects-at-rest-stay-at-rest-5-security-predictions-for-2027 |
+| Retrieval evidence | Objects at Rest Stay at Rest: 5 Security Predictions for 2027 - Cisco Blogs (accessed 2026-12-27, passage retrieved) |
+| Source tier | primary |
+| Deadline | Yes (within 2027) |
+| Subject | Yes (a breach of an enterprise that started with a third-party tool for AI agents) |
+| Magnitude | Yes (public confirmation by one named enterprise) |
+| Resolution condition | Yes (whether such a public confirmation is made) |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | The author attaches a confidence level to the heading of each prediction; this one is 60%. The quotation itself is unhedged and contains no probability. The article says each prediction will be graded publicly in December 2027. The text sets the bar as "a named enterprise, not a research demo; public confirmation through a filing, regulator notice or post-mortem; a malicious or compromised tool—not merely a buggy one—installed by the victim’s own people; and real losses." "Real losses" is a condition not present in the quotation, and no amount is stated |
+
+(Added on December 27, 2026)
+
+### 037 "Anton Chuvakin / Open-weight models reaching 45% or more of enterprise token usage in September 2027 / 2026-12-21"
+
+| Column | Content |
+|---|---|
+| ID | 037 |
+| Row name (formal) | Anton Chuvakin / Open-weight models reaching 45% or more of enterprise token usage in September 2027 / 2026-12-21 |
+| Speaker | Anton Chuvakin (Vice President, Security Product Management, Cisco) |
+| Date of statement | 2026-12-21 |
+| Note on date |  |
+| Medium | His article on the official Cisco blog, "Objects at Rest Stay at Rest: 5 Security Predictions for 2027" |
+| Verbatim quotation | As agents multiply token bills in 2027, enterprises move a much bigger share of AI work to cheaper open-weight models: from about a third of enterprise token usage to 45% or more, as measured by ETR in September 2027. |
+| Preceding sentence | This is the contentious one. |
+| Following sentence | For context, ETR’s September 2026 survey put the open-weight share at 34%, up from 23% a year earlier, with respondents expecting 41% within 12 months. |
+| Primary URL | https://blogs.cisco.com/security/objects-at-rest-stay-at-rest-5-security-predictions-for-2027 |
+| Retrieval evidence | Objects at Rest Stay at Rest: 5 Security Predictions for 2027 - Cisco Blogs (accessed 2026-12-27, passage retrieved) |
+| Source tier | primary |
+| Deadline | Yes (September 2027) |
+| Subject | Yes (the share of open-weight models in enterprise AI token usage) |
+| Magnitude | Yes (45% or more) |
+| Resolution condition | Yes (whether the September 2027 survey by the research firm ETR gives 45% or more) |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | The author attaches a confidence level to the heading of each prediction; this one is 55%. The quotation itself is unhedged and contains no probability. The article says each prediction will be graded publicly in December 2027. The following sentence gives the September 2026 value of the same survey as 34%, and respondents' own expectation for 12 months later as 41% |
+
+(Added on December 27, 2026)
+
+### 038 "Gary Marcus / No AGI within 2027 / 2026-12-23"
+
+| Column | Content |
+|---|---|
+| ID | 038 |
+| Row name (formal) | Gary Marcus / No AGI within 2027 / 2026-12-23 |
+| Speaker | Gary Marcus (cognitive scientist, Professor Emeritus, New York University) |
+| Date of statement | 2026-12-23 |
+| Note on date | Date the episode was released. Secondary reporting (Benzinga) says "in an episode released Wednesday"; 23 December 2026 was a Wednesday |
+| Medium | Remarks on the programme "All Things Markets" (host: Anthony Scaramucci), as reported by Benzinga |
+| Verbatim quotation | My number one prediction for 2027 is that we won’t get there in 2027. |
+| Preceding sentence | (the article's narration; no sentence by the speaker retrieved) |
+| Following sentence | You still have a lot of fundamental conceptual discoveries to make that we haven’t made. |
+| Primary URL | https://www.benzinga.com/markets/tech/26/12/64426342/elon-musk-says-superhuman-ai-is-coming-by-2027-gary-marcus-says-not-so-fast-warns-ai-stocks-could-continue-to-deflate |
+| Retrieval evidence | Elon Musk Says Superhuman AI Is Coming by 2027, Gary Marcus Says Not So Fast: Warns AI Stocks Could ‘Cont - Benzinga (accessed 2026-12-27, passage retrieved) |
+| Source tier | secondary |
+| Deadline | Yes (within 2027) |
+| Subject | Partial (that "there" means AGI comes from the article's narration; "AGI" has no agreed definition across the field) |
+| Magnitude | No |
+| Resolution condition | No |
+| Deadline status | Not yet elapsed |
+| Forecaster's own later assessment | (none; deadline not yet elapsed) |
+| Facts stated in primary sources | (not yet recorded as of registration on 2026-12-27) |
+| Pre- / post-resolution | Pre-resolution |
+| Registration commit |  |
+| Notes | The article omits, with an ellipsis, what stands between the quotation and the following sentence. The speaker lists his forecasts for 2027 in "Nine predictions for 2027 from a generative AI realist," dated 21 December 2026 (https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a ), but the forecasts themselves are behind a paywall and have not been reached. Row 005 is his forecast on the same subject for 2025 |
+
 ---
 
 ## The machine-readable files
@@ -1718,6 +2298,35 @@ The interval is roughly six months.
 Two reasons are given. That the models used for forecasting improved. That progress was slightly slower than expected. **The author places the cause of the revision both on the side of his own method and on the side of the world.** This book records the sentence as it stands.
 
 The two reservations set out in Chapter 5 apply here unchanged. The source is secondary. Whether the "median" refers to the same event as the deadline in 006 "AI Futures Project / Superhuman coder reached in March 2027" cannot be confirmed; FutureSearch itself notes that the quotations do not specifically concern the arrival of superhuman coding. This book therefore records the pair not as "a revision of 006" but as **"a revision, by the lead author of 006, of a related median."** It sits in that row's outcome layer, with the distinction stated in the notes.
+
+(Added on December 27, 2026)
+
+### Arrival of a superhuman AI researcher — AI Futures Project
+
+- **Before**: 013 "Daniel Kokotajlo / About 50% chance that AIs do the whole research process by the end of 2028 / 2026-09-30"
+- **After**: 028 "AI Futures Project / Superhuman AI Researcher likely to arrive at some point in 2027 / 2026-11-10"
+
+| | Before | After |
+|---|---|---|
+| Date of statement | 30 September 2026 | 10 November 2026 |
+| Speaker | Daniel Kokotajlo | AI Futures Project (six authors, including Kokotajlo) |
+| Deadline | by end of 2028 | at some point in 2027 |
+| Strength | about 50% chance | likely |
+| Condition | none | present (assuming no substantial deliberate slowdown) |
+| Source tier | primary | primary |
+
+The interval is 41 days.
+
+**The reason the authors attached to the revision:**
+
+> While there were many factors and sources of evidence that influenced us, the single biggest source was the METR report.
+
+The same post states the earlier expectation as "Previously, Daniel, the most bullish of us, assigned a 50% chance of Superhuman AI Researcher (SAR) before 2029."
+
+The subject of 013 is AIs doing "the whole research process"; the subject of 028 is a "Superhuman AI Researcher (SAR)." The two terms are not identical. This book records the pair as "a revision, by the speaker of 013, of a related expectation."
+
+This revision occurred after 013 was registered as pre-resolution on 29 October 2026. Unlike the two in the first edition, the earlier row was in this book before it was revised.
+Row 013 keeps its values as registered.
 
 ---
 
@@ -2026,6 +2635,11 @@ The White House published the results of the summit in a fact sheet dated 25 Sep
 On 22 November 2026, this book appended the outcome layer of row 009 in a commit separate from the registration, 56 days after the last day of the deadline week.
 No later assessment by the speaker has been reached.
 The next row to reach its deadline is 007 "Global Call for AI Red Lines / Call for an international agreement on AI red lines by the end of 2026 / 2025-09-22," on 31 December 2026.
+
+(Added on December 27, 2026)
+
+Two rows now reach their deadline on 31 December 2026.
+In addition to 007, row 025 "Elon Musk / Possible arrival of AI smarter than any human by the end of 2026 / 2026-01-22," with the same deadline, was registered four days before it.
 
 In other words, **this book has not yet proved its own proposition.** Proof occurs row by row, in the course of pre-resolution rows acquiring their outcomes. What the first edition can show is only that the registry is placed in a shape where that course is possible.
 

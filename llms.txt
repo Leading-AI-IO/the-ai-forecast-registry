@@ -32,6 +32,11 @@
 > now carries twenty-three rows: five post-resolution, eighteen
 > pre-resolution; seventeen primary, six secondary.
 >
+> (Added on December 27, 2026)
+> On December 27, 2026, rows 024 to 038 were registered. The registry
+> now carries thirty-eight rows: five post-resolution, thirty-three
+> pre-resolution; twenty-nine primary, nine secondary.
+>
 > (Added on November 22, 2026)
 > On November 22, 2026, the outcome layer of row 009 was appended in a
 > commit separate from its registration: its deadline has elapsed, a White
@@ -52,7 +57,7 @@
 
 - [Full text (Japanese)](docs/jp/the-ai-forecast-registry_JP.md): 序章・全8章・終章収録
 - [Full text (English)](docs/en/the-ai-forecast-registry_EN.md): Complete English edition
-- [Registry (canonical)](data/registry.json): Single registry shared by both editions, 23 rows as of October 29, 2026 (8 in the first edition), 38 columns, with column definitions and operating rules
+- [Registry (canonical)](data/registry.json): Single registry shared by both editions, 38 rows as of December 27, 2026 (8 in the first edition), 38 columns, with column definitions and operating rules
 - [Registry (derived)](data/registry.csv): Spreadsheet form generated from the canonical file
 - [Citation metadata](CITATION.cff): How to cite this registry (added on November 22, 2026 with version 1.1)
 - [Outcomes (derived)](data/outcomes.csv): Appended outcomes, one line per appending (added on November 22, 2026). Rows are never rewritten; outcomes are appended to `outcomes` in the canonical file, and the outcome columns of registry.csv keep their values as registered
@@ -306,6 +311,25 @@
   verdict, and it does not rewrite row 009: the outcome is appended as a
   separate record. The next row to reach its deadline is 007, on December
   31, 2026
+
+- (Added on December 27, 2026) On December 27, 2026, the book registered
+  fifteen rows, 024 to 038, all pre-resolution: the "AI 2027" document
+  itself (reached in primary form for the first time), Elon Musk at Davos
+  on January 22, 2026 ("smarter than any human by the end of this year"),
+  Vinod Khosla, Geoffrey Hinton, the AI Futures Project's November 2026
+  timelines update, Jakub Pachocki, Mustafa Suleyman (two rows), Casey
+  Newton (three rows), Anton Chuvakin of Cisco (three rows) and Gary
+  Marcus. Twelve are from primary sources and three from secondary ones.
+  Three of the fifteen state all four requisites explicitly: row 033 (the
+  best model passing 200 on the Epoch Capabilities Index by the end of
+  2027), row 036 (a named enterprise publicly confirming in 2027 a breach
+  that started with a malicious agent tool) and row 037 (open-weight
+  models reaching 45% or more of enterprise token usage in ETR's September
+  2027 survey). Of thirty-eight rows, five can be settled by a third
+  party. Chapter 6 records that the authors of row 028 moved an
+  expectation related to row 013 from the end of 2028 to 2027, 41 days
+  after row 013's statement and after row 013 had been registered. Two
+  rows, 007 and 025, reach their deadline on December 31, 2026
 
 - The book discloses what it has not reached in primary form as of the
   first edition: the "AI 2027" document itself at ai-2027.com, whose

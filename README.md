@@ -5,8 +5,8 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
-[![Rows](https://img.shields.io/badge/Rows-23-informational)](data/registry.csv)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--22-brightgreen)](https://github.com/Leading-AI-IO/the-ai-forecast-registry/releases)
+[![Rows](https://img.shields.io/badge/Rows-38-informational)](data/registry.csv)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--27-brightgreen)](https://github.com/Leading-AI-IO/the-ai-forecast-registry/releases)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24429813.svg)](https://doi.org/10.5281/zenodo.24429813)
 
 <p align="left">
@@ -150,6 +150,10 @@ Future of Life Instituteの書簡について、本書は「停止は実現し�
 
 次の検証点は、2026年12月31日である（007「Global Call for AI Red Lines／2026年末までのAIレッドライン国際合意要求／2025-09-22」）。
 
+（2026年12月27日追記）
+
+2026年12月31日に期限が来る行は、007と025「Elon Musk／2026年末までのどの人間よりも賢いAIの出現可能性／2026-01-22」の2行になった。
+
 （2026年11月22日追記）
 
 台帳の更新は、月に1回程度行う。期限を迎えた行の帰結層の確認と、新しい行の登録を、その機会にまとめて行う。
@@ -163,6 +167,7 @@ Future of Life Instituteの書簡について、本書は「停止は実現し�
 | — | 2026-11-22 | 009の帰結を追記（期限の到来・一次資料の記載。本人の事後評価は未到達）。23行／決着後5・決着前18は変わらない |
 | **v1.1** | 2026-11-22 | 版を固定し、Zenodoで保存（DOIを付与）。決着前に登録した行に帰結を追記した後の最初の版。`CITATION.cff` と `.zenodo.json` を追加し、更新手順書に帰結の扱い（2-3〜2-6）、更新の頻度（第6章）、版とDOIの手順（第7章）、期限の一覧（付録F）を追記し、`registry.json` の `rules` に帰結層の定義を追加 |
 | — | 2026-11-22 | v1.1のDOIを `CITATION.cff` とREADMEに記載（版のDOI 10.5281/zenodo.24429814、全版のDOI 10.5281/zenodo.24429813）。DOIはReleaseの後でしか分からないため、Zenodoに保存された版のファイルには含まれない |
+| — | 2026-12-27 | 024〜038を登録（38行／決着後5・決着前33／一次29・二次9）。四要件をすべて明示した予測3行（033・036・037）を含む。013の見込みの修正を第6章に記録。版は据え置き |
 
 ---
 
@@ -256,6 +261,13 @@ Issues は歓迎する。受け付けるのは次の二種である。
 - 2023年3月の公開書簡に反対した Yann LeCun・Andrew Ng の対話の一次記録、および Sam Altman の当該発言の一次所在
 - Metaculus のAI関連の個別の問い（解決基準の文言と解決済みの結果）
 - AI Impacts 研究者調査（2016／2022／2023）の一次ページ
+
+（2026年12月27日追記）
+
+上の一覧のうち、次の2つに到達した。
+
+- AI 2027本体（`ai-2027.com`）。期限付きの言明を024として登録した。Daniel Kokotajloを著者に含む見込みの更新は、028として登録した
+- Gary Marcus「Six (or seven) predictions for AI 2026 from a Generative AI realist」の完全URL：https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026
 
 ---
 

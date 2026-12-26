@@ -4,8 +4,8 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
-[![Rows](https://img.shields.io/badge/Rows-23-informational)](data/registry.csv)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--22-brightgreen)](https://github.com/Leading-AI-IO/the-ai-forecast-registry/releases)
+[![Rows](https://img.shields.io/badge/Rows-38-informational)](data/registry.csv)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--27-brightgreen)](https://github.com/Leading-AI-IO/the-ai-forecast-registry/releases)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24429813.svg)](https://doi.org/10.5281/zenodo.24429813)
 
 <p align="left">
@@ -139,6 +139,10 @@ The deadline of row 009 has passed. On 22 November 2026, the outcome layer of ro
 
 The next test is 31 December 2026 (007 "Global Call for AI Red Lines / Call for an international agreement on AI red lines by the end of 2026 / 2025-09-22").
 
+(Added on December 27, 2026)
+
+Two rows now reach their deadline on 31 December 2026: 007 and 025 "Elon Musk / Possible arrival of AI smarter than any human by the end of 2026 / 2026-01-22."
+
 (Added on November 22, 2026)
 
 The registry is updated roughly once a month. Checking the outcome layer of rows whose deadlines have arrived and registering new rows are done together on that occasion.
@@ -152,6 +156,7 @@ In a month in which an outcome is appended, the version is raised and archived o
 | — | 2026-11-22 | Appended the outcome of row 009 (deadline status and facts stated in primary sources; no later assessment by the speaker reached). The counts of 23 rows / 5 post-resolution, 18 pre-resolution are unchanged |
 | **v1.1** | 2026-11-22 | Version fixed and archived on Zenodo with a DOI. The first version after an outcome was appended to a row registered before resolution. Added `CITATION.cff` and `.zenodo.json`; added to the update runbook the handling of outcomes (2-3 to 2-6), the update frequency (chapter 6), the version and DOI procedure (chapter 7) and the list of deadlines (appendix F); added outcome-layer definitions to `rules` in `registry.json` |
 | — | 2026-11-22 | Recorded the DOI of v1.1 in `CITATION.cff` and the README (version DOI 10.5281/zenodo.24429814; DOI for all versions 10.5281/zenodo.24429813). The DOI is known only after the Release, so it is not contained in the files archived on Zenodo |
+| — | 2026-12-27 | Registered rows 024 to 038 (38 rows / 5 post-resolution, 33 pre-resolution / 29 primary, 9 secondary), including three forecasts that state all four requisites (033, 036, 037). Recorded a revision of the expectation in row 013 in Chapter 6. Version unchanged |
 
 ---
 
@@ -245,6 +250,13 @@ In particular, information is welcome on the following, which this book has not 
 - The primary record of the Yann LeCun / Andrew Ng conversation opposing the March 2023 open letter, and the primary location of Sam Altman's remarks on it
 - Individual Metaculus questions on AI (the wording of their resolution criteria and their resolved outcomes)
 - The primary pages of the AI Impacts expert surveys (2016 / 2022 / 2023)
+
+(Added on December 27, 2026)
+
+Two items on the list above have been reached.
+
+- "AI 2027" itself (`ai-2027.com`). Its dated statement is registered as row 024. An updated expectation with Daniel Kokotajlo among the authors is registered as row 028
+- The complete URL of Gary Marcus, "Six (or seven) predictions for AI 2026 from a Generative AI realist": https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026
 
 ---
 

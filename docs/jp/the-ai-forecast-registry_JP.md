@@ -119,6 +119,12 @@ FLIの書簡について、本書は「停止は実現しなかった」と書�
 2026年10月29日に追記した011から023の資料は、同日に著者が到達したものである。
 到達は該当箇所の取得であり、全文の取得ではない。各行の到達証明の欄に、その旨を記す。
 
+（2026年12月27日追記）
+
+2026年12月27日に追記した024から038の資料は、同日に著者が到達したものである。
+到達は該当箇所の取得であり、全文の取得ではない。
+024は、006が2026年9月14日の時点で未到達としていた一次資料（`ai-2027.com`）に到達して起こした行である。
+
 ### 参考文献
 
 - Future of Life Institute, "Pause Giant AI Experiments: An Open Letter," March 22, 2023. https://futureoflife.org/open-letter/pause-giant-ai-experiments/
@@ -503,6 +509,21 @@ FLIの書簡について、本書は「停止は実現しなかった」と書�
 | （2026年10月29日追記）<br>021 | Mustafa Suleyman／2027年の医療記録における「コーディング型」の飛躍の目前到達／2026-10-22 | ○ | ○ | × | × | 決着前 |
 | （2026年10月29日追記）<br>022 | Jack Clark／2027年末までのProgramBenchの飽和／2026-10-26 | ○ | ○ | △ | △ | 決着前 |
 | （2026年10月29日追記）<br>023 | Anthropic, PBC／数年以内のPowerful AIの広範な利用可能化／2026-10-26 | △ | ○ | △ | △ | 決着前 |
+| （2026年12月27日追記）<br>024 | AI Futures Project／2027年3月までに熟練者が数年かかるソフトウェア作業を80%の信頼度でこなすAI／2025-04-03 | ○ | ○ | ○ | △ | 決着前 |
+| （2026年12月27日追記）<br>025 | Elon Musk／2026年末までのどの人間よりも賢いAIの出現可能性／2026-01-22 | ○ | ○ | △ | × | 決着前 |
+| （2026年12月27日追記）<br>026 | Vinod Khosla／2035年または2040年までの30〜50%の不完全就業・失業／2026-09-14 | ○ | ○ | ○ | △ | 決着前 |
+| （2026年12月27日追記）<br>027 | Geoffrey Hinton／2026年内または2027年のAIによる「チョルノービリ」／2026-11-03 | ○ | △ | △ | △ | 決着前 |
+| （2026年12月27日追記）<br>028 | AI Futures Project／2027年中の超人的AI研究者の到達／2026-11-10 | ○ | ○ | ○ | △ | 決着前 |
+| （2026年12月27日追記）<br>029 | Jakub Pachocki／早ければ2027年の事前学習の根本的進歩の雪崩／2026-11-22 | △ | ○ | △ | × | 決着前 |
+| （2026年12月27日追記）<br>030 | Mustafa Suleyman／2027年の自立して稼ぐAIエージェントの出現／2026-12-06 | ○ | ○ | × | △ | 決着前 |
+| （2026年12月27日追記）<br>031 | Mustafa Suleyman／2028年までのデジタル知識労働の多くでの人間の水準超え／2026-12-07 | ○ | ○ | △ | △ | 決着前 |
+| （2026年12月27日追記）<br>032 | Casey Newton／2027年末までの、AIが研究の過半を主導するというフロンティアラボの報告／2026-12-17 | ○ | ○ | ○ | △ | 決着前 |
+| （2026年12月27日追記）<br>033 | Casey Newton／2027年末までの最高性能モデルのEpoch能力指数200超え／2026-12-17 | ○ | ○ | ○ | ○ | 決着前 |
+| （2026年12月27日追記）<br>034 | Casey Newton／2027年末時点の中国の最高モデルの米国に対する9か月以上の遅れ／2026-12-17 | ○ | ○ | ○ | △ | 決着前 |
+| （2026年12月27日追記）<br>035 | Anton Chuvakin／2027年の本番AIエージェントでの作業単位の期限付き認証情報の利用は25%未満／2026-12-21 | ○ | ○ | ○ | △ | 決着前 |
+| （2026年12月27日追記）<br>036 | Anton Chuvakin／2027年の悪意あるエージェント用ツールを起点とする侵害の実名企業による公表／2026-12-21 | ○ | ○ | ○ | ○ | 決着前 |
+| （2026年12月27日追記）<br>037 | Anton Chuvakin／2027年9月の企業トークン利用でのオープンウェイトAIモデルの比率45%以上／2026-12-21 | ○ | ○ | ○ | ○ | 決着前 |
+| （2026年12月27日追記）<br>038 | Gary Marcus／2027年内のAGI不到来／2026-12-23 | ○ | △ | × | × | 決着前 |
 
 ○＝明示されている　△＝あるが判定に解釈を要する　×＝明示されていない
 
@@ -712,6 +733,102 @@ FLIの書簡について、本書は「停止は実現しなかった」と書�
 
 23行のうち、第三者が答えを確認できるのは、引き続き2行である。
 
+（2026年12月27日追記）
+
+2026年12月27日に、次の15行を追記した。
+
+- 024「AI Futures Project／2027年3月までに熟練者が数年かかるソフトウェア作業を80%の信頼度でこなすAI／2025-04-03」
+- 025「Elon Musk／2026年末までのどの人間よりも賢いAIの出現可能性／2026-01-22」
+- 026「Vinod Khosla／2035年または2040年までの30〜50%の不完全就業・失業／2026-09-14」
+- 027「Geoffrey Hinton／2026年内または2027年のAIによる「チョルノービリ」／2026-11-03」
+- 028「AI Futures Project／2027年中の超人的AI研究者の到達／2026-11-10」
+- 029「Jakub Pachocki／早ければ2027年の事前学習の根本的進歩の雪崩／2026-11-22」
+- 030「Mustafa Suleyman／2027年の自立して稼ぐAIエージェントの出現／2026-12-06」
+- 031「Mustafa Suleyman／2028年までのデジタル知識労働の多くでの人間の水準超え／2026-12-07」
+- 032「Casey Newton／2027年末までの、AIが研究の過半を主導するというフロンティアラボの報告／2026-12-17」
+- 033「Casey Newton／2027年末までの最高性能モデルのEpoch能力指数200超え／2026-12-17」
+- 034「Casey Newton／2027年末時点の中国の最高モデルの米国に対する9か月以上の遅れ／2026-12-17」
+- 035「Anton Chuvakin／2027年の本番AIエージェントでの作業単位の期限付き認証情報の利用は25%未満／2026-12-21」
+- 036「Anton Chuvakin／2027年の悪意あるエージェント用ツールを起点とする侵害の実名企業による公表／2026-12-21」
+- 037「Anton Chuvakin／2027年9月の企業トークン利用でのオープンウェイトAIモデルの比率45%以上／2026-12-21」
+- 038「Gary Marcus／2027年内のAGI不到来／2026-12-23」
+
+15行のうち、四要件をすべて明示した行は3行（033・036・037）である。
+001と007は要求であり、予測として書かれた行で四要件をすべて明示しているのは、この3行である。
+3行に共通するのは、答えを出す者が発言者の外に置かれていることである。
+
+- 033 ── Epoch AIが公表する得点
+- 036 ── 実名の企業による公表
+- 037 ── 調査会社ETRの2027年9月の調査
+
+残る12行は、決着条件が「△」の行が9行、「なし」の行が3行である。
+
+「なし」の3行は、可能性の言明が2行、定義の一致していない語による言明が1行である。
+
+- 可能性の言明 ── 025（might）、029（could conceivably）
+- 定義の一致していない語による言明 ── 038（AGI）
+
+「△」の9行は、答えを出すのに足りないものが行ごとに違う。
+
+- どの作業・試験・統計で測るか ── 024、026、031
+- 該当とみなす規模や水準 ── 027、030
+- 該当したことの確認の手続き ── 028、032
+- 月数への換算の方法 ── 034
+- 二つの調査のどちらで決めるか ── 035
+
+029は期限も「as soon as 2027（早ければ2027年）」であり、いつまでにかを明示していない。
+
+追記後の分布は、次のとおりである。
+
+**第三者が期限到来時に当否を確定できる行 ── 5行**
+
+- 001「Future of Life Institute／GPT-4超の訓練の6か月停止要求」
+- 007「Global Call for AI Red Lines／2026年末までのAIレッドライン国際合意要求」
+- 033「Casey Newton／2027年末までの最高性能モデルのEpoch能力指数200超え」
+- 036「Anton Chuvakin／2027年の悪意あるエージェント用ツールを起点とする侵害の実名企業による公表」
+- 037「Anton Chuvakin／2027年9月の企業トークン利用でのオープンウェイトAIモデルの比率45%以上」
+
+**本人の判定を待つ行 ── 12行**
+
+- 002「Gary Marcus／2024年内の画期的GPT不出現」
+- 003「Gary Marcus／生成AIバブルの崩壊開始時期」
+- 004「Gary Marcus／生成AIバブルの崩壊時期の修正」
+- 005「Gary Marcus／2025年内のAGI不到来」
+- 010「Bill Gates／AIの恩恵の行き先を決める今後12〜18か月の決定」
+- 011「Geoffrey Hinton／議会がAIに安全策を設けるまでの猶予は1年ほど」
+- 013「Daniel Kokotajlo／2028年末までにAIが研究の全工程を担う確率は約50%」
+- 015「Jack Clark／完全な再帰的自己改善が可能になる時期の2027年への前倒し」
+- 021「Mustafa Suleyman／2027年の医療記録における「コーディング型」の飛躍の目前到達」
+- 025「Elon Musk／2026年末までのどの人間よりも賢いAIの出現可能性」
+- 029「Jakub Pachocki／早ければ2027年の事前学習の根本的進歩の雪崩」
+- 038「Gary Marcus／2027年内のAGI不到来」
+
+**定義または述語に解釈が残る行 ── 21行**
+
+- 006「AI Futures Project／2027年3月の超人的コーダー到達」
+- 008「Dario Amodei／6〜12か月以内のエージェント群によるインターネット掌握能力」
+- 009「Bernie Sanders／米中首脳会談での先端AI開発停止と超知能禁止の条約交渉への期待」
+- 012「Alan Chan ほか22名／2028年半ばまでの数か月規模のAI研究開発プロジェクトの自動化」
+- 014「Marius Hobbhahn／今後2年以内の完全に自動化されたAI研究者の構築」
+- 016「国際通貨基金（IMF）／想定を上回るAI投資による2029年までの世界GDPの0.6%押し上げ」
+- 017「Demis Hassabis／来年以降の数年でAIシステムへのハッキング事件が重大化しうる」
+- 018「Jack Clark／特異点的な条件下での2030年までの米国GDP44兆ドル到達」
+- 019「Elon Musk／2027年末頃のOptimusの課題解決とTesla外の企業への出荷」
+- 020「Mark Zuckerberg／今後1年でのMuseのコスト効率の10倍超の改善」
+- 022「Jack Clark／2027年末までのProgramBenchの飽和」
+- 023「Anthropic, PBC／数年以内のPowerful AIの広範な利用可能化」
+- 024「AI Futures Project／2027年3月までに熟練者が数年かかるソフトウェア作業を80%の信頼度でこなすAI」
+- 026「Vinod Khosla／2035年または2040年までの30〜50%の不完全就業・失業」
+- 027「Geoffrey Hinton／2026年内または2027年のAIによる「チョルノービリ」」
+- 028「AI Futures Project／2027年中の超人的AI研究者の到達」
+- 030「Mustafa Suleyman／2027年の自立して稼ぐAIエージェントの出現」
+- 031「Mustafa Suleyman／2028年までのデジタル知識労働の多くでの人間の水準超え」
+- 032「Casey Newton／2027年末までの、AIが研究の過半を主導するというフロンティアラボの報告」
+- 034「Casey Newton／2027年末時点の中国の最高モデルの米国に対する9か月以上の遅れ」
+- 035「Anton Chuvakin／2027年の本番AIエージェントでの作業単位の期限付き認証情報の利用は25%未満」
+
+38行のうち、第三者が答えを確認できるのは5行になった。2行から増えたのは、2026年9月14日の第1版以降で初めてである。
+
 ## 形が示すこと
 
 この章の表は、予測の良し悪しを示していない。示しているのは、**誰がその予測に答えを出せるか**である。
@@ -730,6 +847,13 @@ FLIの書簡について、本書は「停止は実現しなかった」と書�
 006「AI Futures Project／2027年3月の超人的コーダー到達」について、本書は2026年9月14日の時点で、`ai-2027.com` に直接到達できていない。上に引いた定義は、第三者のサイトが同文書の付録から引用したものである。Kokotajlo本人が「中央値は2028年から2029年に後退した」と述べたとされる発言も、共著組織FutureSearchの記事を経由している。
 
 本書の基準では、これは「二次」である。第4章の台帳では、006「AI Futures Project／2027年3月の超人的コーダー到達」の「出典の階層」欄に二次と記し、一次到達の時点で行を追記する。**一次に到達できていない行を、到達したかのように書かない。** 第1版の8行のうち、この1行だけがその状態にある。
+
+（2026年12月27日追記）
+
+本書は2026年12月27日に、`ai-2027.com` に直接到達した。
+同サイトの補足欄「Why we forecast a superhuman coder in early 2027」にある期限付きの言明を、024「AI Futures Project／2027年3月までに熟練者が数年かかるソフトウェア作業を80%の信頼度でこなすAI／2025-04-03」として追記した。
+同じ欄の超人的コーダーの定義には、006の逐語（第三者サイト経由）にない「while being much faster and cheaper（それでいて、はるかに速く安い）」という条件がある。
+006の行は、登録時の値のまま残す。
 
 ### 参考文献
 
@@ -800,6 +924,21 @@ FLIの書簡について、本書は「停止は実現しなかった」と書�
 | （2026年10月29日追記）<br>021 | Mustafa Suleyman／2027年の医療記録における「コーディング型」の飛躍の目前到達／2026-10-22 | 二次 | 決着前 |
 | （2026年10月29日追記）<br>022 | Jack Clark／2027年末までのProgramBenchの飽和／2026-10-26 | 一次 | 決着前 |
 | （2026年10月29日追記）<br>023 | Anthropic, PBC／数年以内のPowerful AIの広範な利用可能化／2026-10-26 | 一次 | 決着前 |
+| （2026年12月27日追記）<br>024 | AI Futures Project／2027年3月までに熟練者が数年かかるソフトウェア作業を80%の信頼度でこなすAI／2025-04-03 | 一次 | 決着前 |
+| （2026年12月27日追記）<br>025 | Elon Musk／2026年末までのどの人間よりも賢いAIの出現可能性／2026-01-22 | 一次 | 決着前 |
+| （2026年12月27日追記）<br>026 | Vinod Khosla／2035年または2040年までの30〜50%の不完全就業・失業／2026-09-14 | 一次 | 決着前 |
+| （2026年12月27日追記）<br>027 | Geoffrey Hinton／2026年内または2027年のAIによる「チョルノービリ」／2026-11-03 | 二次 | 決着前 |
+| （2026年12月27日追記）<br>028 | AI Futures Project／2027年中の超人的AI研究者の到達／2026-11-10 | 一次 | 決着前 |
+| （2026年12月27日追記）<br>029 | Jakub Pachocki／早ければ2027年の事前学習の根本的進歩の雪崩／2026-11-22 | 一次 | 決着前 |
+| （2026年12月27日追記）<br>030 | Mustafa Suleyman／2027年の自立して稼ぐAIエージェントの出現／2026-12-06 | 一次 | 決着前 |
+| （2026年12月27日追記）<br>031 | Mustafa Suleyman／2028年までのデジタル知識労働の多くでの人間の水準超え／2026-12-07 | 二次 | 決着前 |
+| （2026年12月27日追記）<br>032 | Casey Newton／2027年末までの、AIが研究の過半を主導するというフロンティアラボの報告／2026-12-17 | 一次 | 決着前 |
+| （2026年12月27日追記）<br>033 | Casey Newton／2027年末までの最高性能モデルのEpoch能力指数200超え／2026-12-17 | 一次 | 決着前 |
+| （2026年12月27日追記）<br>034 | Casey Newton／2027年末時点の中国の最高モデルの米国に対する9か月以上の遅れ／2026-12-17 | 一次 | 決着前 |
+| （2026年12月27日追記）<br>035 | Anton Chuvakin／2027年の本番AIエージェントでの作業単位の期限付き認証情報の利用は25%未満／2026-12-21 | 一次 | 決着前 |
+| （2026年12月27日追記）<br>036 | Anton Chuvakin／2027年の悪意あるエージェント用ツールを起点とする侵害の実名企業による公表／2026-12-21 | 一次 | 決着前 |
+| （2026年12月27日追記）<br>037 | Anton Chuvakin／2027年9月の企業トークン利用でのオープンウェイトAIモデルの比率45%以上／2026-12-21 | 一次 | 決着前 |
+| （2026年12月27日追記）<br>038 | Gary Marcus／2027年内のAGI不到来／2026-12-23 | 二次 | 決着前 |
 
 2026年9月16日時点で、台帳は10行になった。
 決着後 5行、決着前 5行。
@@ -810,6 +949,12 @@ FLIの書簡について、本書は「停止は実現しなかった」と書�
 2026年10月29日時点で、台帳は23行になった。
 決着後 5行、決着前 18行。
 一次 17行、二次 6行。
+
+（2026年12月27日追記）
+
+2026年12月27日時点で、台帳は38行になった。
+決着後 5行、決着前 33行。
+一次 29行、二次 9行。
 
 ---
 
@@ -1501,6 +1646,456 @@ FLIの書簡について、本書は「停止は実現しなかった」と書�
 | 登録コミット |`0fcc7c5ba3444e81da216fa715a48be655cf1a8f` |
 | 補足 | 直前の一文は、逐語引用の直前に置かれた節見出し。直後の一文は、続く箇条書きの第1項。表紙に「Subject to Completion」の表示がある登録届出書であり、文言は今後の改訂で変わりうる。同書類は、IDCによる2031年までの累積経済効果22.5兆ドルの推計を引用し、「We believe the impact could be even greater.」と記す（第三者の推計の引用を含むため本行に含めない） |
 
+（2026年12月27日追記）
+
+### 024「AI Futures Project／2027年3月までに熟練者が数年かかるソフトウェア作業を80%の信頼度でこなすAI／2025-04-03」
+
+| 列 | 内容 |
+|---|---|
+| ID | 024 |
+| 行名（正式名称） | AI Futures Project／2027年3月までに熟練者が数年かかるソフトウェア作業を80%の信頼度でこなすAI／2025-04-03 |
+| 発言者 | AI Futures Project（Daniel Kokotajlo、Scott Alexander、Thomas Larsen、Eli Lifland、Romeo Dean） |
+| 発言日 | 2025-04-03 |
+| 発言日の注記 | 一次サイトの表示「Published April 3rd 2025」による |
+| 媒体 | シナリオ文書「AI 2027」（ウェブ版）の補足欄「Why we forecast a superhuman coder in early 2027」 |
+| 逐語引用 | If the trend continues to speed up, by March 2027 AIs could succeed with 80% reliability on software tasks that would take a skilled human years to complete. |
+| 直前の一文 | According to a recent METR report, the length of coding tasks AIs can handle, their “time horizon”, doubled every 7 months from 2019 - 2024 and every 4 months from 2024-onward. |
+| 直後の一文 | Such is roughly the capability progression in AI 2027. |
+| 参考訳 | この傾向が加速し続ければ、2027年3月までに、AIは、熟練した人間が完了に数年を要するソフトウェア作業を80%の信頼度で成功させうる。 |
+| 一次URL | https://ai-2027.com/ |
+| 到達証明 | AI 2027（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 一次 |
+| 期限 | あり（2027年3月） |
+| 対象 | あり（AIによるソフトウェア作業） |
+| 尺度 | あり（80%の信頼度／熟練者で数年分の作業） |
+| 決着条件 | △（could＝可能性の言明で、条件節（傾向が加速し続ければ）を伴う。どの作業で信頼度を測るかの手続きが定められていない） |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 006「AI Futures Project／2027年3月の超人的コーダー到達／2025-04-03」が未到達としていた一次資料に到達したため起こした行。同じ欄は、超人的コーダーを「an AI system that can do any coding tasks that the best AGI company engineer does, while being much faster and cheaper」と定義する。006の逐語（第三者サイト経由）には「while being much faster and cheaper」がない。シナリオ本文は2027年3月の節に「Agent-3 is a fast and cheap superhuman coder.」と置く。ページ冒頭には「(Added Nov 22 2025 ...) 2027 was our modal (most likely) year at the time of publication, our medians were somewhat longer.」とある。ページは公開後に加筆されており、2025年4月3日時点の文面との照合は未実施 |
+
+（2026年12月27日追記）
+
+### 025「Elon Musk／2026年末までのどの人間よりも賢いAIの出現可能性／2026-01-22」
+
+| 列 | 内容 |
+|---|---|
+| ID | 025 |
+| 行名（正式名称） | Elon Musk／2026年末までのどの人間よりも賢いAIの出現可能性／2026-01-22 |
+| 発言者 | Elon Musk（Tesla 最高経営責任者） |
+| 発言日 | 2026-01-22 |
+| 発言日の注記 | 一次ページに日付の表示なし（「recorded at the World Economic Forum annual meeting in Davos」）。二次報道（Euronewsほか）は2026年1月22日の登壇とする |
+| 媒体 | 対談（世界経済フォーラム年次総会、ダボス。聞き手Larry Fink）。主催者が掲載した書き起こしによる |
+| 逐語引用 | We might have AI that is smarter than any human by the end of this year. |
+| 直前の一文 | I don't know what's going to happen in 10 years, but the rate at which AI is progressing, I think we've... |
+| 直後の一文 | And I would say no later than next year. |
+| 参考訳 | 今年の終わりまでに、どの人間よりも賢いAIができているかもしれない。 |
+| 一次URL | https://www.weforum.org/podcasts/meet-the-leader/conversation-with-elon-musk-davos-2026 |
+| 到達証明 | Conversation with Elon Musk \| World Economic Forum（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 一次 |
+| 期限 | あり（2026-12-31。直後の一文は「遅くとも来年」＝2027年とする） |
+| 対象 | あり（どの人間よりも賢いAI） |
+| 尺度 | △（smarter than any human＝どの人間よりも賢い。測れる尺度の明示なし） |
+| 決着条件 | なし（might＝可能性の言明。「どの人間よりも賢い」と言える状態が定められていない） |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 期限の4日前に登録した。直後の一文に続けて「And then probably by 2030 or 2031, call it five years from now, AI will be smarter than all of humanity collectively.」と述べている（本行に含めない）。同じページの抜粋表示は、直前の言いよどみを除いた一文「The rate at which AI is progressing, I think we might have AI that is smarter than any human by the end of this year.」である |
+
+（2026年12月27日追記）
+
+### 026「Vinod Khosla／2035年または2040年までの30〜50%の不完全就業・失業／2026-09-14」
+
+| 列 | 内容 |
+|---|---|
+| ID | 026 |
+| 行名（正式名称） | Vinod Khosla／2035年または2040年までの30〜50%の不完全就業・失業／2026-09-14 |
+| 発言者 | Vinod Khosla（Khosla Ventures 創業者） |
+| 発言日 | 2026-09-14 |
+| 発言日の注記 |  |
+| 媒体 | The Informationへの本人寄稿「Refounding America: The Tax Code Needs to Change in the Age of AI」 |
+| 逐語引用 | The question isn’t whether mass underemployment arrives by 2035 or 2040—I’d put my guesstimate of 30% to 50% underemployment or unemployment with very wide error bars—but whether we have a coherent policy framework ready when it does and a strong safety net for those impacted. |
+| 直前の一文 | And that shift will happen faster than most people in Washington believe. |
+| 直後の一文 | And yes, in this world, production of goods and services will grow fast, and many alternative better jobs as speculated below will be created. |
+| 参考訳 | 問題は、大規模な不完全就業が2035年または2040年までに到来するかどうかではなく――私の当て推量では、非常に大きな誤差の幅つきで、不完全就業または失業は30%から50%である――それが到来したときに、一貫した政策の枠組みと、影響を受ける人々のための強固な安全網を用意できているかどうかである。 |
+| 一次URL | https://www.theinformation.com/articles/refounding-america-tax-code-needs-change-age-ai |
+| 到達証明 | Refounding America: The Tax Code Needs to Change in the Age of AI — The Information（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 一次 |
+| 期限 | あり（2035年または2040年） |
+| 対象 | あり（不完全就業または失業） |
+| 尺度 | あり（30%〜50%） |
+| 決着条件 | △（期限が二つ併記され、「不完全就業または失業」をどの統計で測るかが定められていない） |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 本人は同じ段落で「The number 30% to 50% is unimportant.」と述べている。同記事に別の言明あり（「AI will do at least 80% of the economically valuable work humans do today in 80% of jobs」。期限なし） |
+
+（2026年12月27日追記）
+
+### 027「Geoffrey Hinton／2026年内または2027年のAIによる「チョルノービリ」／2026-11-03」
+
+| 列 | 内容 |
+|---|---|
+| ID | 027 |
+| 行名（正式名称） | Geoffrey Hinton／2026年内または2027年のAIによる「チョルノービリ」／2026-11-03 |
+| 発言者 | Geoffrey Hinton（トロント大学名誉教授・2024年ノーベル物理学賞） |
+| 発言日 | 2026-11-03 |
+| 発言日の注記 | 記事の掲載日。インタビューの実施日は記事に記載なし |
+| 媒体 | インタビュー（The Guardian、聞き手Robert Booth） |
+| 逐語引用 | Either later this year or next year we’ll see Chornobyl, and that may be enough to make people really pay attention, |
+| 直前の一文 | （記事の地の文。本人の発言としては未取得） |
+| 直後の一文 | （記事の地の文。本人の発言としては未取得） |
+| 参考訳 | 今年の後半か来年のどちらかに、私たちはチョルノービリを見ることになるだろう。それは、人々に本当に注意を払わせるのに十分かもしれない。 |
+| 一次URL | https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai |
+| 到達証明 | AI ‘godfather’ Geoffrey Hinton: it might turn out we were better off without AI \| UK news \| The Guardian（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 二次 |
+| 期限 | あり（今年の後半か来年／2027-12-31） |
+| 対象 | △（Chornobyl＝比喩。AIに関わる大規模な事件を指すことは、記事の地の文による） |
+| 尺度 | △（Chornobyl＝規模の比喩。測れる規模の明示なし） |
+| 決着条件 | △（記事は本人が挙げた例として、広範な電圧低下を起こす電力系統への攻撃と、金融システムを1週間止める事件を記す。どの規模から該当するかは定められていない） |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 記者が本人から聞き取った発言として記事に掲載されたもの（出典の階層は二次とした）。逐語引用の末尾の読点は原文のまま。記事は、この出来事が原子力事故を指すのではないと記す。011の発言者 |
+
+（2026年12月27日追記）
+
+### 028「AI Futures Project／2027年中の超人的AI研究者の到達／2026-11-10」
+
+| 列 | 内容 |
+|---|---|
+| ID | 028 |
+| 行名（正式名称） | AI Futures Project／2027年中の超人的AI研究者の到達／2026-11-10 |
+| 発言者 | AI Futures Project（Eli Lifland、Brendan Halstead、Daniel Kokotajlo ほか3名） |
+| 発言日 | 2026-11-10 |
+| 発言日の注記 | ページのメタ情報（公開日時）は2026-11-11T01:15:14+09:00で、協定世界時では2026-11-10。日本からの表示は「Nov 11, 2026」 |
+| 媒体 | AI Futures Projectのブログ「Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All」 |
+| 逐語引用 | Now, all of us forecast that Superhuman AI Researcher (SAR) will likely arrive at some point in 2027 (assuming no substantial deliberate slowdown). |
+| 直前の一文 | SAR is roughly the point at which a company would rather fire all their human researchers and rely solely on automated AI researchers than have a team of the best human researchers in the world with no AIs. |
+| 直後の一文 | We also predict a 35-65% chance that Top-Expert-Dominating AI (TED-AI), AIs that can automate all white-collar work, will arrive before 2028. |
+| 参考訳 | いま、私たち全員が、超人的AI研究者（SAR）は2027年中のどこかの時点で到来する可能性が高いと予測している（大幅な意図的減速がないと仮定した場合）。 |
+| 一次URL | https://blog.aifutures.org/p/q35-timelines-update-looks-like-the |
+| 到達証明 | Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 一次 |
+| 期限 | あり（2027年内） |
+| 対象 | あり（超人的AI研究者（SAR）の到来） |
+| 尺度 | あり（脚注1の定義：AGI企業で最良の人間の研究者と同等の研究の目利きを持ち、そのコーディングを完全に自動化できるAI） |
+| 決着条件 | △（likely＝見込みで、大幅な意図的減速がないという条件を伴う。定義はあるが、企業の内部にあるAIがそれを満たしたかの確認手続きが定められていない） |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 脚注番号1〜3は省いた。同じ段落の前に「Previously, Daniel, the most bullish of us, assigned a 50% chance of Superhuman AI Researcher (SAR) before 2029.」とあり、本人たちが以前の見込みからの変更を述べている。013の発言者Daniel Kokotajloは著者の一人。変更の記録は第6章に置く |
+
+（2026年12月27日追記）
+
+### 029「Jakub Pachocki／早ければ2027年の事前学習の根本的進歩の雪崩／2026-11-22」
+
+| 列 | 内容 |
+|---|---|
+| ID | 029 |
+| 行名（正式名称） | Jakub Pachocki／早ければ2027年の事前学習の根本的進歩の雪崩／2026-11-22 |
+| 発言者 | Jakub Pachocki（OpenAI チーフサイエンティスト） |
+| 発言日 | 2026-11-22 |
+| 発言日の注記 |  |
+| 媒体 | OpenAI公式サイトの本人記事「Perplexity and Intelligence」 |
+| 逐語引用 | While this field relies more on experimentation, there is a long history of simple insights being missed for years; and so as soon as 2027 we could conceivably see a similar avalanche of fundamental pretraining advancements. |
+| 直前の一文 | Having experienced that allows us to extrapolate—such a sudden transformation is plausible in deep learning research too. |
+| 直後の一文 | While I expect AI will also significantly contribute to progress on alignment and monitoring, I think that progress is unlikely to be fast enough to allow the full potential acceleration in pretraining. |
+| 参考訳 | この分野は実験により強く依存するものの、単純な洞察が何年も見落とされてきた長い歴史がある。したがって、早ければ2027年にも、事前学習の根本的な進歩の同様の雪崩を目にすることが考えられる。 |
+| 一次URL | https://openai.com/index/perplexity-and-intelligence/ |
+| 到達証明 | Perplexity and Intelligence \| OpenAI（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 一次 |
+| 期限 | △（as soon as 2027＝早ければ2027年。最も早い時期だけが示され、いつまでにかの明示なし） |
+| 対象 | あり（事前学習の根本的な進歩） |
+| 尺度 | △（avalanche＝雪崩。測れる尺度の明示なし） |
+| 決着条件 | なし（could conceivably＝考えられるという可能性の言明。何をもって雪崩とするかが述べられていない） |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 逐語引用の文末の脚注番号5は省いた。「similar（同様の）」は、同じ段落で述べられた、数学の未解決問題でモデルが相次いで成果を出した経験を指す。同記事に別の言明あり（「we should expect further transformative capabilities as we enter the ~0.68-0.7 log-perplexity window」。期限なし）。012の共著者 |
+
+（2026年12月27日追記）
+
+### 030「Mustafa Suleyman／2027年の自立して稼ぐAIエージェントの出現／2026-12-06」
+
+| 列 | 内容 |
+|---|---|
+| ID | 030 |
+| 行名（正式名称） | Mustafa Suleyman／2027年の自立して稼ぐAIエージェントの出現／2026-12-06 |
+| 発言者 | Mustafa Suleyman（Microsoft AI 最高経営責任者） |
+| 発言日 | 2026-12-06 |
+| 発言日の注記 | 投稿IDから求めた投稿時刻は2026-12-06T03:50:13Z（協定世界時） |
+| 媒体 | 本人のX投稿 |
+| 逐語引用 | Next year they’ll be able to generate their own revenues, own assets (probably crypto), use their profits to buy their own compute and operate with increasing autonomy. |
+| 直前の一文 | But another concern I have had for a while is the arrival of SSAs (Self Sustaining Agents). |
+| 直後の一文 | This would be a treacherous turn. |
+| 参考訳 | 来年には、それらは自ら収益を生み、資産（おそらく暗号資産）を所有し、利益で自らの計算資源を買い、ますます高い自律性で動けるようになる。 |
+| 一次URL | https://x.com/mustafasuleyman/status/2129423138874401075 |
+| 到達証明 | XユーザーのMustafa Suleymanさん: 「We are all very fixated on RSI. ...」（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 一次 |
+| 期限 | あり（来年／2027年内） |
+| 対象 | あり（SSA＝自立して活動を続けるAIエージェント） |
+| 尺度 | なし |
+| 決着条件 | △（be able to＝能力の言明。そうしたエージェントが現れれば確認できるが、どの程度の収益・自律性で該当するかが定められていない） |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 「they」は直前の一文のSSAsを指す。同じ投稿は、AIエージェントに事業を営ませるAndon Labsのベンチマークを引いている。021・031の発言者 |
+
+（2026年12月27日追記）
+
+### 031「Mustafa Suleyman／2028年までのデジタル知識労働の多くでの人間の水準超え／2026-12-07」
+
+| 列 | 内容 |
+|---|---|
+| ID | 031 |
+| 行名（正式名称） | Mustafa Suleyman／2028年までのデジタル知識労働の多くでの人間の水準超え／2026-12-07 |
+| 発言者 | Mustafa Suleyman（Microsoft AI 最高経営責任者） |
+| 発言日 | 2026-12-07 |
+| 発言日の注記 | 記事は2026年12月7日付で、登壇を「on Monday」とする。2026年12月7日は月曜日 |
+| 媒体 | 登壇（Fortune Brainstorm AI、サンフランシスコ。聞き手Jeremy Kahn）。Fortuneの報道による |
+| 逐語引用 | exceed human-level performance on many, if not most, digital knowledge work tasks, “I think likely in ’27, but certainly by ’28. |
+| 直前の一文 | （記事の地の文。本人の発言としては未取得） |
+| 直後の一文 | （記事の地の文。本人の発言としては未取得） |
+| 参考訳 | ほとんどとは言わないまでも多くのデジタルの知識労働の作業で、人間の水準の成績を超える。おそらく2027年、しかし2028年までには確実に、と私は考える。 |
+| 一次URL | https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/ |
+| 到達証明 | No, you can’t make Claude or ChatGPT ‘suffer’: Microsoft’s AI chief on the consciousness debate \| Fortune（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 二次 |
+| 期限 | あり（おそらく2027年、確実に2028年まで／2028-12-31） |
+| 対象 | あり（デジタルの知識労働の作業） |
+| 尺度 | △（many, if not most＝ほとんどとは言わないまでも多くの。割合の明示なし） |
+| 決着条件 | △（human-level performance＝人間の水準をどの作業・どの試験で測るかが定められていない） |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 主語（models）は記事の地の文による。引用の途中に開きの引用符が一つ余分にあるのは記事の表記のまま。記事は、2月のFinancial Timesでの本人の見込み（パソコンで行う作業のほとんどが1年から18か月で完全に自動化される）より幅を持たせた見込みだと記す。2月の発言の一次資料は本行の登録時点で台帳に未収載。021・030の発言者 |
+
+（2026年12月27日追記）
+
+### 032「Casey Newton／2027年末までの、AIが研究の過半を主導するというフロンティアラボの報告／2026-12-17」
+
+| 列 | 内容 |
+|---|---|
+| ID | 032 |
+| 行名（正式名称） | Casey Newton／2027年末までの、AIが研究の過半を主導するというフロンティアラボの報告／2026-12-17 |
+| 発言者 | Casey Newton（Platformer 創刊者・記者） |
+| 発言日 | 2026-12-17 |
+| 発言日の注記 | ページの表示は「17 Dec 2026」。ページのメタ情報（公開日時）は2026-12-18T01:22:44Z（協定世界時） |
+| 媒体 | 本人のニュースレターPlatformer「7 predictions for 2027」 |
+| 逐語引用 | By the end of 2027, at least one frontier lab will report that AI leads the majority of its research, with humans supervising rather than doing the work. |
+| 直前の一文 | Barring industrywide agreement (or government orders) to “pace the frontier,” I see little reason to doubt him. |
+| 直後の一文 | Epoch AI's Capabilities Index, which rolls dozens of benchmarks into a single score, has risen about 14 points a year since reasoning models arrived in late 2024. |
+| 参考訳 | 2027年末までに、少なくとも一つのフロンティアラボが、AIが自社の研究の過半を主導し、人間は作業をするのではなく監督していると報告する。 |
+| 一次URL | https://www.platformer.news/7-predictions-for-2027/ |
+| 到達証明 | 7 predictions for 2027（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 一次 |
+| 期限 | あり（2027-12-31） |
+| 対象 | あり（フロンティアラボによる自社研究の報告） |
+| 尺度 | あり（少なくとも1社／研究の過半） |
+| 決着条件 | △（報告の有無は確認できるが、「フロンティアラボ」の範囲と「AIが主導する」の測り方が定められていない） |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 直前の一文の「him」はJack Clarkで、その前の文が015にあたる見込みに触れている。同記事には、Anthropicが自社の研究開発作業の26%をClaudeが「主導」していると報告した旨の記述がある。同記事の033・034とは別の予測 |
+
+（2026年12月27日追記）
+
+### 033「Casey Newton／2027年末までの最高性能モデルのEpoch能力指数200超え／2026-12-17」
+
+| 列 | 内容 |
+|---|---|
+| ID | 033 |
+| 行名（正式名称） | Casey Newton／2027年末までの最高性能モデルのEpoch能力指数200超え／2026-12-17 |
+| 発言者 | Casey Newton（Platformer 創刊者・記者） |
+| 発言日 | 2026-12-17 |
+| 発言日の注記 | ページの表示は「17 Dec 2026」。ページのメタ情報（公開日時）は2026-12-18T01:22:44Z（協定世界時） |
+| 媒体 | 本人のニュースレターPlatformer「7 predictions for 2027」 |
+| 逐語引用 | I predict that by the end of 2027, the best model will crack 200, which would represent roughly two years of progress packed into one. |
+| 直前の一文 | Today's top model, Anthropic's Claude Fable 5.2, scores about 173. |
+| 直後の一文 | （該当なし。直後は次の予測の見出し） |
+| 参考訳 | 2027年末までに、最高のモデルは200を突破すると私は予測する。これは、およそ2年分の進歩が1年に詰め込まれることを意味する。 |
+| 一次URL | https://www.platformer.news/7-predictions-for-2027/ |
+| 到達証明 | 7 predictions for 2027（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 一次 |
+| 期限 | あり（2027-12-31） |
+| 対象 | あり（Epoch AIの能力指数（Capabilities Index）での最高性能モデルの得点。指数の名は二文前にある） |
+| 尺度 | あり（200を超える） |
+| 決着条件 | あり（第三者であるEpoch AIが公表する得点が200を超えたか否か） |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 登録時点の得点は、直前の一文によれば約173。指数の算出方法が改定された場合の扱いは述べられていない。同記事の032・034とは別の予測 |
+
+（2026年12月27日追記）
+
+### 034「Casey Newton／2027年末時点の中国の最高モデルの米国に対する9か月以上の遅れ／2026-12-17」
+
+| 列 | 内容 |
+|---|---|
+| ID | 034 |
+| 行名（正式名称） | Casey Newton／2027年末時点の中国の最高モデルの米国に対する9か月以上の遅れ／2026-12-17 |
+| 発言者 | Casey Newton（Platformer 創刊者・記者） |
+| 発言日 | 2026-12-17 |
+| 発言日の注記 | ページの表示は「17 Dec 2026」。ページのメタ情報（公開日時）は2026-12-18T01:22:44Z（協定世界時） |
+| 媒体 | 本人のニュースレターPlatformer「7 predictions for 2027」 |
+| 逐語引用 | So here's my prediction: by the end of 2027, the best Chinese model will trail the best American one by at least nine months on Epoch AI's capabilities index, up from roughly seven today. |
+| 直前の一文 | (Chinese labs have since moved on to Gemini; I expect Google will bring an end to that, too.) |
+| 直後の一文 | There will still be plenty of cheap, capable open-weight models from DeepSeek, Alibaba, and Moonshot, but the AI race will remain the US’ to lose. |
+| 参考訳 | そこで私の予測はこうである。2027年末までに、中国の最高のモデルは、Epoch AIの能力指数で、米国の最高のモデルに少なくとも9か月遅れる。現在のおよそ7か月から広がる。 |
+| 一次URL | https://www.platformer.news/7-predictions-for-2027/ |
+| 到達証明 | 7 predictions for 2027（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 一次 |
+| 期限 | あり（2027-12-31） |
+| 対象 | あり（中国と米国それぞれの最高モデルの差） |
+| 尺度 | あり（9か月以上） |
+| 決着条件 | △（測る指数は示されているが、得点の差を月数に換算する方法が定められていない） |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 同記事の032・033とは別の予測 |
+
+（2026年12月27日追記）
+
+### 035「Anton Chuvakin／2027年の本番AIエージェントでの作業単位の期限付き認証情報の利用は25%未満／2026-12-21」
+
+| 列 | 内容 |
+|---|---|
+| ID | 035 |
+| 行名（正式名称） | Anton Chuvakin／2027年の本番AIエージェントでの作業単位の期限付き認証情報の利用は25%未満／2026-12-21 |
+| 発言者 | Anton Chuvakin（Cisco セキュリティ製品管理担当バイスプレジデント） |
+| 発言日 | 2026-12-21 |
+| 発言日の注記 |  |
+| 媒体 | Cisco公式ブログの本人記事「Objects at Rest Stay at Rest: 5 Security Predictions for 2027」 |
+| 逐語引用 | Fewer than 25% of production deployments will use task-scoped credentials that expire when the task ends. |
+| 直前の一文 | As agents leave pilots in 2027, most will inherit a human’s role and access, or the broad access once handed to workloads. |
+| 直後の一文 | Expiring delegation takes integration work. |
+| 参考訳 | 本番環境への導入のうち、作業が終われば失効する、作業単位に限定した認証情報を使うものは25%未満になる。 |
+| 一次URL | https://blogs.cisco.com/security/objects-at-rest-stay-at-rest-5-security-predictions-for-2027 |
+| 到達証明 | Objects at Rest Stay at Rest: 5 Security Predictions for 2027 - Cisco Blogs（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 一次 |
+| 期限 | あり（2027年。直前の一文による） |
+| 対象 | あり（AIエージェントの本番環境への導入） |
+| 尺度 | あり（25%未満） |
+| 決着条件 | △（同記事の採点表は「2027 enterprise IAM or Cisco Duo survey」とし、二つの調査のどちらで決めるかが定められていない） |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 本人が各予測の見出しに確信度を付けており、本予測は75%。逐語そのものは断定形で、確率を含まない。同記事は、各予測を2026年12月から1年後の2027年12月に公開で採点すると記す。CiscoはAIエージェントの認証情報を管理する製品を販売している（同記事に記載） |
+
+（2026年12月27日追記）
+
+### 036「Anton Chuvakin／2027年の悪意あるエージェント用ツールを起点とする侵害の実名企業による公表／2026-12-21」
+
+| 列 | 内容 |
+|---|---|
+| ID | 036 |
+| 行名（正式名称） | Anton Chuvakin／2027年の悪意あるエージェント用ツールを起点とする侵害の実名企業による公表／2026-12-21 |
+| 発言者 | Anton Chuvakin（Cisco セキュリティ製品管理担当バイスプレジデント） |
+| 発言日 | 2026-12-21 |
+| 発言日の注記 |  |
+| 媒体 | Cisco公式ブログの本人記事「Objects at Rest Stay at Rest: 5 Security Predictions for 2027」 |
+| 逐語引用 | In 2027, a named enterprise publicly confirms a breach that started with a malicious or compromised MCP server, plugin or agent skill that its own developers or employees installed. |
+| 直前の一文 | The last two are about where something finally gives. |
+| 直後の一文 | Agent tool registries look like early package managers, with fewer reviewers and broader permissions—and packages that can read the inbox, call the APIs and act on the user’s behalf. |
+| 参考訳 | 2027年に、名前の明らかな企業が、自社の開発者または従業員が導入した、悪意のある、または侵害されたMCPサーバー、プラグイン、エージェントのスキルを起点とする侵害を公に認める。 |
+| 一次URL | https://blogs.cisco.com/security/objects-at-rest-stay-at-rest-5-security-predictions-for-2027 |
+| 到達証明 | Objects at Rest Stay at Rest: 5 Security Predictions for 2027 - Cisco Blogs（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 一次 |
+| 期限 | あり（2027年内） |
+| 対象 | あり（AIエージェント用の外部ツールを起点とする企業の侵害） |
+| 尺度 | あり（実名の企業1社の公表） |
+| 決着条件 | あり（該当する公表があったか否か） |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 本人が各予測の見出しに確信度を付けており、本予測は60%。逐語そのものは断定形で、確率を含まない。同記事は、各予測を2026年12月から1年後の2027年12月に公開で採点すると記す。本文は判定の基準として「a named enterprise, not a research demo; public confirmation through a filing, regulator notice or post-mortem; a malicious or compromised tool—not merely a buggy one—installed by the victim’s own people; and real losses」を挙げる。「real losses（実際の損失）」は逐語引用にない条件で、額の明示はない |
+
+（2026年12月27日追記）
+
+### 037「Anton Chuvakin／2027年9月の企業トークン利用でのオープンウェイトAIモデルの比率45%以上／2026-12-21」
+
+| 列 | 内容 |
+|---|---|
+| ID | 037 |
+| 行名（正式名称） | Anton Chuvakin／2027年9月の企業トークン利用でのオープンウェイトAIモデルの比率45%以上／2026-12-21 |
+| 発言者 | Anton Chuvakin（Cisco セキュリティ製品管理担当バイスプレジデント） |
+| 発言日 | 2026-12-21 |
+| 発言日の注記 |  |
+| 媒体 | Cisco公式ブログの本人記事「Objects at Rest Stay at Rest: 5 Security Predictions for 2027」 |
+| 逐語引用 | As agents multiply token bills in 2027, enterprises move a much bigger share of AI work to cheaper open-weight models: from about a third of enterprise token usage to 45% or more, as measured by ETR in September 2027. |
+| 直前の一文 | This is the contentious one. |
+| 直後の一文 | For context, ETR’s September 2026 survey put the open-weight share at 34%, up from 23% a year earlier, with respondents expecting 41% within 12 months. |
+| 参考訳 | 2027年にエージェントがトークンの請求額を膨らませるなか、企業はAIの仕事のはるかに大きな割合を、より安価なオープンウェイトのモデルへ移す。企業のトークン利用の約3分の1から、2027年9月にETRが測定する値で45%以上へ。 |
+| 一次URL | https://blogs.cisco.com/security/objects-at-rest-stay-at-rest-5-security-predictions-for-2027 |
+| 到達証明 | Objects at Rest Stay at Rest: 5 Security Predictions for 2027 - Cisco Blogs（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 一次 |
+| 期限 | あり（2027年9月） |
+| 対象 | あり（企業のAIトークン利用に占めるオープンウェイトのモデルの比率） |
+| 尺度 | あり（45%以上） |
+| 決着条件 | あり（調査会社ETRの2027年9月の調査の値が45%以上か否か） |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 本人が各予測の見出しに確信度を付けており、本予測は55%。逐語そのものは断定形で、確率を含まない。同記事は、各予測を2026年12月から1年後の2027年12月に公開で採点すると記す。直後の一文は、同じ調査の2026年9月の値を34%、回答者の12か月後の見込みを41%とする |
+
+（2026年12月27日追記）
+
+### 038「Gary Marcus／2027年内のAGI不到来／2026-12-23」
+
+| 列 | 内容 |
+|---|---|
+| ID | 038 |
+| 行名（正式名称） | Gary Marcus／2027年内のAGI不到来／2026-12-23 |
+| 発言者 | Gary Marcus（認知科学者・ニューヨーク大学名誉教授） |
+| 発言日 | 2026-12-23 |
+| 発言日の注記 | 番組の公開日。二次報道（Benzinga）は「in an episode released Wednesday」とする。2026年12月23日は水曜日 |
+| 媒体 | 番組「All Things Markets」での発言（聞き手Anthony Scaramucci）。Benzingaの報道による |
+| 逐語引用 | My number one prediction for 2027 is that we won’t get there in 2027. |
+| 直前の一文 | （記事の地の文。本人の発言としては未取得） |
+| 直後の一文 | You still have a lot of fundamental conceptual discoveries to make that we haven’t made. |
+| 参考訳 | 2027年についての私の一番の予測は、2027年にはそこに到達しない、ということである。 |
+| 一次URL | https://www.benzinga.com/markets/tech/26/12/64426342/elon-musk-says-superhuman-ai-is-coming-by-2027-gary-marcus-says-not-so-fast-warns-ai-stocks-could-continue-to-deflate |
+| 到達証明 | Elon Musk Says Superhuman AI Is Coming by 2027, Gary Marcus Says Not So Fast: Warns AI Stocks Could ‘Cont - Benzinga（2026-12-27到達・該当箇所を取得） |
+| 出典の階層 | 二次 |
+| 期限 | あり（2027年内） |
+| 対象 | △（there＝AGIを指すことは記事の地の文による。AGIは業界内で定義が一致していない語） |
+| 尺度 | なし |
+| 決着条件 | なし |
+| 期限の到来 | 未到来 |
+| 本人の事後評価 | （なし。期限未到来） |
+| 一次資料の記載 | （2026-12-27の登録時点で未収載） |
+| 決着前／後 | 決着前 |
+| 登録コミット |  |
+| 補足 | 記事は逐語引用と直後の一文のあいだを「…」で省略している。本人は2026年12月21日付の記事「Nine predictions for 2027 from a generative AI realist」（https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a ）に2027年の予測を掲げているが、予測の本文は有料部分にあり、本書は到達していない。同じ対象の2025年版は005 |
+
 ---
 
 ## 機械可読ファイル
@@ -1768,6 +2363,36 @@ Marcusは、本書の台帳に4行を持つ。そのうち3行について、本
 二つの理由が挙げられている。予測に使うモデルが良くなったこと。進歩が予想よりやや遅かったこと。**本人は、修正の原因を自分の手法の側と、世界の側の両方に置いている。** 本書はこの一文をそのまま記録する。
 
 この修正には、第5章で述べた二つの留保がそのまま付く。出典が二次であること。「中央値」が指す事象が、006「AI Futures Project／2027年3月の超人的コーダー到達」の期限そのものと一致するかが確認できないこと。FutureSearch自身が、この引用は超人的コーディングの到達時期を直接指したものではないと注記している。したがって本書は、この対を「006の修正」ではなく、**「006の筆頭著者による、関連する中央値の修正」**として記録する。台帳では006の帰結層に置き、補足欄にこの区別を明記する。
+
+（2026年12月27日追記）
+
+### 超人的AI研究者の到達時期 ── AI Futures Project
+
+- **修正前**：013「Daniel Kokotajlo／2028年末までにAIが研究の全工程を担う確率は約50%／2026-09-30」
+- **修正後**：028「AI Futures Project／2027年中の超人的AI研究者の到達／2026-11-10」
+
+| | 修正前 | 修正後 |
+|---|---|---|
+| 発言日 | 2026年9月30日 | 2026年11月10日 |
+| 発言者 | Daniel Kokotajlo | AI Futures Project（Kokotajloを含む著者6名） |
+| 期限 | 2028年末まで（by end of 2028） | 2027年中（at some point in 2027） |
+| 見込みの強さ | 約50%（about 50% chance） | 可能性が高い（likely） |
+| 条件 | なし | あり（大幅な意図的減速がないと仮定した場合） |
+| 出典の階層 | 一次 | 一次 |
+
+修正までの間隔は、41日である。
+
+**本人たちが修正に付した言葉**：
+
+> While there were many factors and sources of evidence that influenced us, the single biggest source was the METR report.
+> （私たちに影響した要因と証拠は数多くあったが、最大の情報源はMETRの報告書だった）
+
+同じ投稿は、修正前の見込みを「Previously, Daniel, the most bullish of us, assigned a 50% chance of Superhuman AI Researcher (SAR) before 2029.」と書いている。
+
+013の対象は「AIが研究の全工程を担うこと」、028の対象は「超人的AI研究者（SAR）」であり、二つの語は同じではない。本書は、この対を「013の発言者による、関連する見込みの修正」として記録する。
+
+この修正は、013が決着前として登録された2026年10月29日より後に起きた。第1版に載る二件と違い、修正前の行は、修正される前に本書に登録されていた。
+013の行は、登録時の値のまま残す。
 
 ---
 
@@ -2081,6 +2706,11 @@ AI Impactsは、機械学習の研究者を対象に、AIの到達時期につ�
 本書は2026年11月22日に、009の帰結層を登録とは別のコミットで追記した。期限の週の最終日から56日後である。
 本人の事後評価には、到達していない。
 次に期限が来る行は、007「Global Call for AI Red Lines／2026年末までのAIレッドライン国際合意要求／2025-09-22」で、2026年12月31日である。
+
+（2026年12月27日追記）
+
+2026年12月31日に期限が来る行は、2行になった。
+007に加えて、同じ日を期限とする025「Elon Musk／2026年末までのどの人間よりも賢いAIの出現可能性／2026-01-22」を、期限の4日前に登録したためである。
 
 つまり、**本書はまだ自らの命題を証明していない。** 証明は、決着前の行が帰結を得る過程の中で、行ごとに起きる。第1版の時点で本書が示せているのは、その過程が起きうる形に台帳が置かれている、ということだけである。
 
